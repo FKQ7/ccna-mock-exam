@@ -1,0 +1,3978 @@
+[
+  {
+    "id": 1,
+    "text": "Which two traffic types use the Real-Time Transport Protocol (RTP)? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "video",
+        "is_correct": true
+      },
+      {
+        "text": "web",
+        "is_correct": false
+      },
+      {
+        "text": "file transfer",
+        "is_correct": false
+      },
+      {
+        "text": "voice",
+        "is_correct": true
+      },
+      {
+        "text": "peer to peer",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 14.3.4\n\nThe Real-Time Transport Protocol (RTP) is a specialized communication protocol designed specifically to facilitate the end-to-end delivery of data with real-time characteristics, such as interactive audio and video. Within the framework of network applications, particularly those utilizing the User Datagram Protocol (UDP) for transport,\u00a0**voice**\u00a0and\u00a0**video**\u00a0traffic are the primary types that leverage RTP. These media-rich transmissions, which include services such as Voice over IP (VoIP) and live multimedia streaming, are highly sensitive to latency and jitter; consequently, they prioritize the rapid, continuous flow of information over the absolute reliability provided by connection-oriented protocols. While applications such as file transfers and web browsing rely on the retransmission and sequencing mechanisms of TCP to ensure data integrity, real-time multimedia streaming accepts a degree of packet loss in favor of maintaining a synchronized and uninterrupted user experience. To manage these requirements effectively, RTP is often deployed in conjunction with the Real-Time Transport Control Protocol (RTCP) to minimize latency issues and ensure the priority delivery of real-time packets across the network infrastructure."
+  },
+  {
+    "id": 2,
+    "text": "Which wireless technology has low-power and data rate requirements making it popular in home automation applications?",
+    "images": [],
+    "options": [
+      {
+        "text": "ZigBee",
+        "is_correct": true
+      },
+      {
+        "text": "LoRaWAN",
+        "is_correct": false
+      },
+      {
+        "text": "5G",
+        "is_correct": false
+      },
+      {
+        "text": "Wi-Fi",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 4.6.2  \nZigBee is an IEEE 802.15.4 wireless standard designed for creating personal-area networks. Low energy, power, and data rate requirements make Zigbee a popular protocol for connecting home automation devices."
+  },
+  {
+    "id": 3,
+    "text": "Which layer of the TCP/IP model provides a route to forward messages through an internetwork?",
+    "images": [],
+    "options": [
+      {
+        "text": "application",
+        "is_correct": false
+      },
+      {
+        "text": "network access",
+        "is_correct": false
+      },
+      {
+        "text": "internet",
+        "is_correct": true
+      },
+      {
+        "text": "transport",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 3.5.3  \nThe OSI model network layer corresponds directly to the internet layer of the TCP/IP model and is used to describe protocols that address and route messages through an internetwork."
+  },
+  {
+    "id": 4,
+    "text": "Which type of server relies on record types such as A, NS, AAAA, and MX in order to provide services?",
+    "images": [],
+    "options": [
+      {
+        "text": "DNS",
+        "is_correct": true
+      },
+      {
+        "text": "email",
+        "is_correct": false
+      },
+      {
+        "text": "file",
+        "is_correct": false
+      },
+      {
+        "text": "web",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 15.4.2  \nA DNS server stores records that are used to resolve IP addresses to host names. Some DNS record types include the following:\n\nA \u2013 an end device IPv4 address  \nNS \u2013 an authoritative name server  \nAAAA \u2013 an end device IPv6 address  \nMX \u2013 a mail exchange record"
+  },
+  {
+    "id": 5,
+    "text": "What are proprietary protocols?",
+    "images": [],
+    "options": [
+      {
+        "text": "protocols developed by private organizations to operate on any vendor hardware",
+        "is_correct": false
+      },
+      {
+        "text": "protocols that can be freely used by any organization or vendor",
+        "is_correct": false
+      },
+      {
+        "text": "protocols developed by organizations who have control over their definition and operation",
+        "is_correct": true
+      },
+      {
+        "text": "a collection of protocols known as the TCP/IP protocol suite",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 3.3.4  \nProprietary protocols have their definition and operation controlled by one company or vendor. Some of them can be used by different organizations with permission from the owner. The TCP/IP protocol suite is an open standard, not a proprietary protocol."
+  },
+  {
+    "id": 6,
+    "text": "What service is provided by DNS?",
+    "images": [],
+    "options": [
+      {
+        "text": "Resolves domain names, such as cisco.com, into IP addresses.",
+        "is_correct": true
+      },
+      {
+        "text": "A basic set of rules for exchanging text, graphic images, sound, video, and other multimedia files on the web.",
+        "is_correct": false
+      },
+      {
+        "text": "Allows for data transfers between a client and a file server.",
+        "is_correct": false
+      },
+      {
+        "text": "Uses encryption to secure the exchange of text, graphic images, sound, and video on the web.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 15.4.1\n\nThe Domain Name System (DNS) is a foundational application layer protocol designed to automate the translation of human-readable domain names into the numeric IP addresses required for network communication. Because it is impractical for users to memorize complex strings of numbers, DNS provides a hierarchical mapping service that allows individuals to use recognizable names, such as cisco.com, while the network infrastructure continues to route data based on underlying numeric identifiers. This automated resolution process is essential for maintaining connectivity even if a server\u2019s numeric IP address changes, as the updated address can simply be re-linked to the existing domain name without impacting the end user\u2019s experience. While other protocols like HTTP manage the exchange of web content and FTP handles file transfers, DNS specifically serves as the directory service that ensures requests are directed to the correct destination host."
+  },
+  {
+    "id": 7,
+    "text": "A client packet is received by a server. The packet has a destination port number of 110. What service is the client requesting?",
+    "images": [],
+    "options": [
+      {
+        "text": "DNS",
+        "is_correct": false
+      },
+      {
+        "text": "DHCP",
+        "is_correct": false
+      },
+      {
+        "text": "SMTP",
+        "is_correct": false
+      },
+      {
+        "text": "POP3",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 14.4.3\n\nThe transport layer utilizes destination port numbers to identify the specific service or application being requested on a server. According to the standard port assignments defined by the Internet Assigned Numbers Authority (IANA),\u00a0**port 110**\u00a0is reserved as a well-known port for the\u00a0**Post Office Protocol version 3 (POP3)**. When a server receives a packet with this destination port, it recognizes that the client is requesting to establish a connection for retrieving email messages. While other ports are used for different mail services\u2014such as port 25 for SMTP or port 143 for IMAP\u2014port 110 specifically signals the server to direct the traffic to the POP3 application process to facilitate the download of mail to the client\u2019s local application."
+  },
+  {
+    "id": 8,
+    "text": "What command can be used on a Windows PC to see the IP configuration of that computer?",
+    "images": [],
+    "options": [
+      {
+        "text": "show ip interface brief",
+        "is_correct": false
+      },
+      {
+        "text": "ping",
+        "is_correct": false
+      },
+      {
+        "text": "show interfaces",
+        "is_correct": false
+      },
+      {
+        "text": "ipconfig",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 17.5.1\n\nThe\u00a0**ipconfig**\u00a0command is the primary utility used on a Windows-based computer to display its current IP configuration, including the IPv4 and IPv6 addresses, subnet mask, and default gateway. While networking devices like routers and switches use Cisco IOS commands such as\u00a0`show ip interface brief`\u00a0or\u00a0`show interfaces`\u00a0to verify their own configurations, Windows hosts rely on ipconfig to provide a summary of network settings directly from the command prompt. For a more comprehensive view that includes physical (MAC) addresses and DNS server details, the command can be extended with the\u00a0`/all`\u00a0switch"
+  },
+  {
+    "id": 9,
+    "text": "A wired laser printer is attached to a home computer. That printer has been shared so that other computers on the home network can also use the printer. What networking model is in use?",
+    "images": [],
+    "options": [
+      {
+        "text": "client-based",
+        "is_correct": false
+      },
+      {
+        "text": "master-slave",
+        "is_correct": false
+      },
+      {
+        "text": "point-to-point",
+        "is_correct": false
+      },
+      {
+        "text": "peer-to-peer (P2P)",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 1.2.2  \nPeer-to-peer (P2P) networks have two or more network devices that can share resources such as printers or files without having a dedicated server."
+  },
+  {
+    "id": 10,
+    "text": "What characteristic describes a virus?",
+    "images": [],
+    "options": [
+      {
+        "text": "a network device that filters access and traffic coming into a network",
+        "is_correct": false
+      },
+      {
+        "text": "the use of stolen credentials to access private data",
+        "is_correct": false
+      },
+      {
+        "text": "an attack that slows or crashes a device or network service",
+        "is_correct": false
+      },
+      {
+        "text": "malicious software or code running on an end device",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 16.2.1\n\nA virus is a specific type of malware defined as\u00a0**malicious software or code running on an end device**, such as a computer, laptop, or mobile phone. Unlike standalone threats, a virus typically propagates by inserting a copy of itself into another program or executable file and remains dormant until a user runs that host file. Once activated, the virus can spread to other systems through network transfers, file sharing, or email attachments, potentially causing damage ranging from minor annoyances to the total destruction of data and system functionality. This distinguishes viruses from other security concepts, such as firewalls which are hardware or software filters, or denial of service attacks which focus on overwhelming network resources."
+  },
+  {
+    "id": 11,
+    "text": "Three bank employees are using the corporate network. The first employee uses a web browser to view a company web page in order to read some announcements. The second employee accesses the corporate database to perform some financial transactions. The third employee participates in an important live audio conference with other corporate managers in branch offices. If QoS is implemented on this network, what will be the priorities from highest to lowest of the different data types?",
+    "images": [],
+    "options": [
+      {
+        "text": "financial transactions, web page, audio conference",
+        "is_correct": false
+      },
+      {
+        "text": "audio conference, financial transactions, web page",
+        "is_correct": true
+      },
+      {
+        "text": "financial transactions, audio conference, web page",
+        "is_correct": false
+      },
+      {
+        "text": "audio conference, web page, financial transactions",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 1.6.4  \nQoS mechanisms enable the establishment of queue management strategies that enforce priorities for different categories of application data. Thus, this queuing enables voice data to have priority over transaction data, which has priority over web data."
+  },
+  {
+    "id": 12,
+    "text": "Match the description to the IPv6 addressing component. (Not all options are used.)",
+    "images": [
+      "2020-03-26_171754.png"
+    ],
+    "options": [],
+    "explanation": "Topic 12.3.6  \nPlace the options in the following order:\n\n|   |   |\n|---|---|\n|This network portion of the address is assigned by the provider.|global routing|\n|This part of the address is used by an organization to identify subnets.|subnet ID|\n|This part of the address is the equivalent to the host portion of an IPv4 address.|interface ID|"
+  },
+  {
+    "id": 13,
+    "text": "Refer to the exhibit. If Host1 were to transfer a file to the server, what layers of the TCP/IP model would be used?",
+    "images": [
+      "i275370v1n1_275370-2.png"
+    ],
+    "options": [
+      {
+        "text": "only application and Internet layers",
+        "is_correct": false
+      },
+      {
+        "text": "only Internet and network access layers",
+        "is_correct": false
+      },
+      {
+        "text": "only application, Internet, and network access layers",
+        "is_correct": false
+      },
+      {
+        "text": "application, transport, Internet, and network access layers",
+        "is_correct": true
+      },
+      {
+        "text": "only application, transport, network, data link, and physical layers",
+        "is_correct": false
+      },
+      {
+        "text": "application, session, transport, network, data link, and physical layers",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 3.5.3  \nThe TCP/IP model contains the application, transport, internet, and network access layers. A file transfer uses the FTP application layer protocol. The data would move from the application layer through all of the layers of the model and across the network to the file server."
+  },
+  {
+    "id": 14,
+    "text": "Match the characteristic to the forwarding method. (Not all options are used.)",
+    "images": [
+      "28.png"
+    ],
+    "options": [],
+    "explanation": "Topic 7.4.1  \nA store-and-forward switch always stores the entire frame before forwarding, and checks its CRC and frame length. A cut-through switch can forward frames before receiving the destination address field, thus presenting less latency than a store-and-forward switch. Because the frame can begin to be forwarded before it is completely received, the switch may transmit a corrupt or runt frame. All forwarding methods require a Layer 2 switch to forward broadcast frames."
+  },
+  {
+    "id": 15,
+    "text": "Refer to the exhibit. The IP address of which device interface should be used as the default gateway setting of host H1?",
+    "images": [
+      "35.jpg"
+    ],
+    "options": [
+      {
+        "text": "R1: S0/0/0",
+        "is_correct": false
+      },
+      {
+        "text": "R2: S0/0/1",
+        "is_correct": false
+      },
+      {
+        "text": "R1: G0/0",
+        "is_correct": true
+      },
+      {
+        "text": "R2: S0/0/0",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 10.3.1  \nThe default gateway for host H1 is the router interface that is attached to the LAN that H1 is a member of. In this case, that is the G0/0 interface of R1. H1 should be configured with the IP address of that interface in its addressing settings. R1 will provide routing services to packets from H1 that need to be forwarded to remote networks."
+  },
+  {
+    "id": 16,
+    "text": "What service is provided by Internet Messenger?",
+    "images": [],
+    "options": [
+      {
+        "text": "An application that allows real-time chatting among remote users.",
+        "is_correct": true
+      },
+      {
+        "text": "Allows remote access to network devices and servers.",
+        "is_correct": false
+      },
+      {
+        "text": "Resolves domain names, such as cisco.com, into IP addresses.",
+        "is_correct": false
+      },
+      {
+        "text": "Uses encryption to provide secure remote access to network devices and servers.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 1.2.1\n\nInternet Messenger, widely recognized as instant messaging, is a service that facilitates real-time communication between remote users across a network infrastructure. According to the documentation on host roles, it functions as client software that allows individuals to interact synchronously, enabling the immediate exchange of text and ideas within online communities or organizational settings. Unlike asynchronous services such as email, which follow a store-and-forward model, Internet Messenger supports simultaneous messaging where users can both initiate and receive data in a continuous stream to achieve their communication objectives. This application is essential for modern collaboration, often operating through peer-to-peer or hybrid networking models to ensure that users stay connected across geographic and cultural boundaries."
+  },
+  {
+    "id": 17,
+    "text": "Refer to the exhibit. Match the network with the correct IP address and prefix that will satisfy the usable host addressing requirements for each network.",
+    "images": [
+      "i304956v6n1_207918.png",
+      "CCNA1-v7-ITN-IP-Addressing-Exam-Answers-003.png"
+    ],
+    "options": [],
+    "explanation": "Topic 11.7.2  \nNetwork A needs to use 192.168.0.128 /25, which yields 128 host addresses.  \nNetwork B needs to use 192.168.0.0 /26, which yields 64 host addresses.  \nNetwork C needs to use 192.168.0.96 /27, which yields 32 host addresses.  \nNetwork D needs to use 192.168.0.80/30, which yields 4 host addresses."
+  },
+  {
+    "id": 18,
+    "text": "Refer to the exhibit. Which protocol was responsible for building the table that is shown?",
+    "images": [
+      "2021-03-22_150538.jpg"
+    ],
+    "options": [
+      {
+        "text": "DHCP",
+        "is_correct": false
+      },
+      {
+        "text": "ARP",
+        "is_correct": true
+      },
+      {
+        "text": "DNS",
+        "is_correct": false
+      },
+      {
+        "text": "ICMP",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 9.2.7  \nThe table that is shown corresponds to the output of the arp -a command, a command that is used on a Windows PC to display the ARP table."
+  },
+  {
+    "id": 19,
+    "text": "A network administrator notices that some newly installed Ethernet cabling is carrying corrupt and distorted data signals. The new cabling was installed in the ceiling close to fluorescent lights and electrical equipment. Which two factors may interfere with the copper cabling and result in signal distortion and data corruption? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "crosstalk",
+        "is_correct": false
+      },
+      {
+        "text": "extended length of cabling",
+        "is_correct": false
+      },
+      {
+        "text": "**RFI**\u200b",
+        "is_correct": false
+      },
+      {
+        "text": "EMI",
+        "is_correct": true
+      },
+      {
+        "text": "signal attenuation",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 4.3.1\n\nCopper cabling transmits data using electrical pulses, which are highly susceptible to distortion from external electromagnetic signals. According to the sources,\u00a0**electromagnetic interference (EMI)**\u00a0and\u00a0**radio frequency interference (RFI)**\u00a0are two primary factors that can corrupt data signals when cabling is positioned near electronic noise sources such as fluorescent lights, electric motors, or other heavy electrical equipment. While signal attenuation is related to the deterioration of a signal over an extended length of cabling and crosstalk involves interference between adjacent wires within the same cable, EMI and RFI represent external environmental disruptions that can change bit values during transmission. To mitigate these specific effects, network administrators must often use shielded cabling or ensure a physical distance between the data cables and potential sources of interference."
+  },
+  {
+    "id": 20,
+    "text": "A host is trying to send a packet to a device on a remote LAN segment, but there are currently no mappings in its ARP cache. How will the device obtain a destination MAC address?",
+    "images": [],
+    "options": [
+      {
+        "text": "It will send the frame and use its own MAC address as the destination.",
+        "is_correct": false
+      },
+      {
+        "text": "It will send an ARP request for the MAC address of the destination device.",
+        "is_correct": false
+      },
+      {
+        "text": "It will send the frame with a broadcast MAC address.",
+        "is_correct": false
+      },
+      {
+        "text": "It will send a request to the DNS server for the destination MAC address.",
+        "is_correct": false
+      },
+      {
+        "text": "It will send an ARP request for the MAC address of the default gateway.",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 9.2.5\n\nWhen a source host identifies that a destination IP address resides on a\u00a0**remote network segment**, it must forward the packet to its\u00a0**default gateway**\u00a0(the local router) to reach that destination. Because Layer 2 Ethernet frames are designed for local delivery within the same segment, the host requires the physical MAC address of the gateway\u2019s interface to encapsulate the IP packet. If the ARP cache does not contain a mapping for the gateway\u2019s IP address, the host initiates an\u00a0**ARP request**\u00a0specifically for the\u00a0**default gateway\u2019s MAC address**. The host does not request the MAC address of the final destination device, as that device is not on the local segment and cannot respond to local Layer 2 broadcast requests. Once the gateway\u2019s MAC address is resolved and stored in the cache, the host can successfully transmit the frame to the router for further delivery across the internetwork."
+  },
+  {
+    "id": 22,
+    "text": "A client packet is received by a server. The packet has a destination port number of 53. What service is the client requesting?",
+    "images": [],
+    "options": [
+      {
+        "text": "DNS",
+        "is_correct": true
+      },
+      {
+        "text": "NetBIOS (NetBT)",
+        "is_correct": false
+      },
+      {
+        "text": "POP3",
+        "is_correct": false
+      },
+      {
+        "text": "IMAP",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 14.4.3\n\nThe transport layer utilizes destination port numbers to identify the specific application or service being requested on a destination server. According to the standard assignments defined by the Internet Assigned Numbers Authority (IANA),\u00a0**port 53**\u00a0is categorized as a well-known port reserved specifically for the\u00a0**Domain Name System (DNS)**. When a server receives a packet with this destination port, it recognizes that the client is requesting a name resolution service, typically to translate a human-readable domain name into its corresponding numeric IP address. While other services such as POP3 or IMAP utilize their own designated well-known ports (110 and 143 respectively) to facilitate email retrieval, port 53 remains the global standard for DNS queries and responses using both UDP and TCP transport protocols."
+  },
+  {
+    "id": 23,
+    "text": "A network administrator is adding a new LAN to a branch office. The new LAN must support 25 connected devices. What is the smallest network mask that the network administrator can use for the new network?",
+    "images": [],
+    "options": [
+      {
+        "text": "255.255.255.128",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.192",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.224",
+        "is_correct": true
+      },
+      {
+        "text": "255.255.255.240",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 11.7.2\n\nTo support a LAN with 25 connected devices, a network administrator must select a subnet mask that provides a sufficient number of usable host addresses while minimizing the waste of address space. The number of usable hosts is determined by the formula 2_n_\u22122, where\u00a0_n_\u00a0represents the number of host bits remaining in the mask. A subnet mask of\u00a0**255.255.255.224**\u00a0(which corresponds to a /27 prefix) leaves 5 bits for the host portion, allowing for\u00a0**30 usable host addresses**\u00a0(25\u22122=30). This is the most efficient (smallest) block among the choices provided because the next available mask, 255.255.255.240 (/28), only provides 14 usable addresses (24\u22122=14), which would not accommodate the 25 required devices. By utilizing the /27 mask, the administrator ensures that the requirements of the branch office are met while adhering to the principle of maximizing available subnets by minimizing unused IP addresses."
+  },
+  {
+    "id": 24,
+    "text": "What characteristic describes a Trojan horse?",
+    "images": [],
+    "options": [
+      {
+        "text": "malicious software or code running on an end device",
+        "is_correct": true
+      },
+      {
+        "text": "an attack that slows or crashes a device or network service",
+        "is_correct": false
+      },
+      {
+        "text": "the use of stolen credentials to access private data",
+        "is_correct": false
+      },
+      {
+        "text": "a network device that filters access and traffic coming into a network",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 16.2.1\n\nA Trojan horse is a specialized form of malware characterized by\u00a0**malicious software or code running on an end device**\u00a0that intentionally disguises itself as a legitimate program to deceive users. Unlike viruses which attach to existing host programs or worms which are standalone and self-propagating, Trojan horses rely on user interaction\u2014such as opening an email attachment or executing a download\u2014to be loaded and activated on a system. Once executed, the software can perform a variety of illegitimate actions, including the destruction of data, the theft of sensitive information, or the creation of unauthorized back doors that provide threat actors with persistent access to the compromised host. Because they present a harmful payload within a seemingly benign package, Trojan horses are considered a primary external security threat that exploits human trust rather than relying solely on technical system vulnerabilities."
+  },
+  {
+    "id": 25,
+    "text": "What service is provided by HTTPS?",
+    "images": [],
+    "options": [
+      {
+        "text": "Uses encryption to provide secure remote access to network devices and servers.",
+        "is_correct": false
+      },
+      {
+        "text": "Resolves domain names, such as cisco.com, into IP addresses.",
+        "is_correct": false
+      },
+      {
+        "text": "Uses encryption to secure the exchange of text, graphic images, sound, and video on the web.",
+        "is_correct": true
+      },
+      {
+        "text": "Allows remote access to network devices and servers.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 15.3.2\n\nHypertext Transfer Protocol Secure (HTTPS) is the encrypted version of HTTP, designed to provide authentication and secure data transmission across the World Wide Web. While standard HTTP transmits data in plaintext that can be intercepted and read, HTTPS utilizes Secure Socket Layer (SSL) or Transport Layer Security (TLS) to encrypt the data stream as it travels between the client browser and the web server. This encryption specifically protects various types of web content\u2014including text, graphic images, and multimedia files\u2014ensuring that the information remains confidential and has not been altered during transit. Consequently, many organizations implement HTTPS as a security policy to authenticate websites and protect user interactions against data interception and theft."
+  },
+  {
+    "id": 26,
+    "text": "A technician with a PC is using multiple applications while connected to the Internet. How is the PC able to keep track of the data flow between multiple application sessions and have each application receive the correct packet flows?",
+    "images": [],
+    "options": [
+      {
+        "text": "The data flow is being tracked based on the destination MAC address of the technician PC.",
+        "is_correct": false
+      },
+      {
+        "text": "The data flow is being tracked based on the source port number that is used by each application.",
+        "is_correct": true
+      },
+      {
+        "text": "The data flow is being tracked based on the source IP address that is used by the PC of the technician.",
+        "is_correct": false
+      },
+      {
+        "text": "The data flow is being tracked based on the destination IP address that is used by the PC of the technician.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 14.4.1  \nThe source port number of an application is randomly generated and used to individually keep track of each session connecting out to the Internet. Each application will use a unique source port number to provide simultaneous communication from multiple applications through the Internet."
+  },
+  {
+    "id": 27,
+    "text": "A network administrator is adding a new LAN to a branch office. The new LAN must support 61 connected devices. What is the smallest network mask that the network administrator can use for the new network?",
+    "images": [],
+    "options": [
+      {
+        "text": "255.255.255.240",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.224",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.192",
+        "is_correct": true
+      },
+      {
+        "text": "255.255.255.128",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 11.7.2\n\nTo support a LAN with 61 connected devices, the network administrator must select a subnet mask that provides a sufficient number of usable host addresses while minimizing wasted address space. The number of usable hosts is calculated using the formula 2_n_\u22122, where\u00a0_n_\u00a0represents the number of host bits remaining in the mask. A subnet mask of\u00a0**255.255.255.192**\u00a0(which corresponds to a /26 prefix) leaves 6 bits for the host portion, providing\u00a0**62 usable host addresses**. This is the most efficient (smallest) mask among the choices because the next tighter mask, 255.255.255.224 (/27), only provides 30 usable addresses, which is insufficient for the 61 required devices. While the 255.255.255.128 (/25) mask would also accommodate the devices, it provides 126 usable addresses and would therefore result in a significant number of unused IP addresses compared to the /26 option."
+  },
+  {
+    "id": 28,
+    "text": "Refer to the exhibit. Match the network with the correct IP address and prefix that will satisfy the usable host addressing requirements for each network. (Not all options are used.)",
+    "images": [
+      "i207918v1n1_207918-1-1.jpg",
+      "2021-11-07_115520.jpg"
+    ],
+    "options": [],
+    "explanation": "Topic 11.7.2  \nNetwork A needs to use 192.168.0.0 /25 which yields 128 host addresses.  \nNetwork B needs to use 192.168.0.128 /26 which yields 64 host addresses.  \nNetwork C needs to use 192.168.0.192 /27 which yields 32 host addresses.  \nNetwork D needs to use 192.168.0.224 /30 which yields 4 host addresses."
+  },
+  {
+    "id": 29,
+    "text": "What characteristic describes a DoS attack?",
+    "images": [],
+    "options": [
+      {
+        "text": "the use of stolen credentials to access private data",
+        "is_correct": false
+      },
+      {
+        "text": "a network device that filters access and traffic coming into a network",
+        "is_correct": false
+      },
+      {
+        "text": "software that is installed on a user device and collects information about the user",
+        "is_correct": false
+      },
+      {
+        "text": "an attack that slows or crashes a device or network service",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 16.2.4\n\nA Denial of Service (DoS) attack is a malicious attempt to prevent legitimate users from accessing network services or resources by intentionally consuming system capacity. According to the sources, the primary characteristic of this attack type is that it is designed to\u00a0**slow or crash**\u00a0the applications and processes running on a network device. While other security threats such as identity theft or spyware focus on stealing data or monitoring user activity, DoS attacks prioritize the disruption of service availability, often leading to significant operational downtime and financial loss for an organization."
+  },
+  {
+    "id": 30,
+    "text": "Match the application protocols to the correct transport protocols.",
+    "images": [
+      "2023-04-11_151037.jpg"
+    ],
+    "options": [],
+    "explanation": "Topic 14.4.3"
+  },
+  {
+    "id": 31,
+    "text": "What service is provided by SMTP?",
+    "images": [],
+    "options": [
+      {
+        "text": "Allows clients to send email to a mail server and the servers to send email to other servers.",
+        "is_correct": true
+      },
+      {
+        "text": "Allows remote access to network devices and servers.",
+        "is_correct": false
+      },
+      {
+        "text": "Uses encryption to provide secure remote access to network devices and servers.",
+        "is_correct": false
+      },
+      {
+        "text": "An application that allows real-time chatting among remote users.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 15.3.4\n\nThe Simple Mail Transfer Protocol (SMTP) is a foundational application layer protocol designed to facilitate the reliable transmission of electronic mail across a network. According to the sources, its primary function is to enable email clients to send messages to a local mail server and to allow those mail servers to further relay messages to other servers across the internet. Unlike retrieval protocols such as POP3 or IMAP, which are used by clients to download or manage mail stored on a server, SMTP specifically handles the outgoing delivery process and requires a properly formatted message header containing recipient and sender addresses. This service operates using a store-and-forward method where messages are spooled and periodically retried if the destination server is temporarily busy or offline, ensuring that communication remains persistent even when immediate end-to-end connectivity is not available."
+  },
+  {
+    "id": 32,
+    "text": "Which scenario describes a function provided by the transport layer?",
+    "images": [],
+    "options": [
+      {
+        "text": "A student is using a classroom VoIP phone to call home. The unique identifier burned into the phone is a transport layer address used to contact another network device on the same network.",
+        "is_correct": false
+      },
+      {
+        "text": "A student is playing a short web-based movie with sound. The movie and sound are encoded within the transport layer header.",
+        "is_correct": false
+      },
+      {
+        "text": "A student has two web browser windows open in order to access two web sites. The transport layer ensures the correct web page is delivered to the correct browser window.",
+        "is_correct": true
+      },
+      {
+        "text": "A corporate worker is accessing a web server located on a corporate network. The transport layer formats the screen so the web page appears properly no matter what device is being used to view the web site.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 14.1.2  \nThe source and destination port numbers are used to identify the correct application and window within that application."
+  },
+  {
+    "id": 33,
+    "text": "Refer to the exhibit. Host B on subnet Teachers transmits a packet to host D on subnet Students. Which Layer 2 and Layer 3 addresses are contained in the PDUs that are transmitted from host B to the router?",
+    "images": [
+      "i204796v11n1_204796-TOPOLOGY-ARP.png"
+    ],
+    "options": [],
+    "explanation": "Topic 9.1.2  \nThe source and destination port numbers are used to identify the correct application and window within that application."
+  },
+  {
+    "id": 34,
+    "text": "What does the term \u201cattenuation\u201d mean in data communication?",
+    "images": [],
+    "options": [
+      {
+        "text": "strengthening of a signal by a networking device",
+        "is_correct": false
+      },
+      {
+        "text": "leakage of signals from one cable pair to another",
+        "is_correct": false
+      },
+      {
+        "text": "time for a signal to reach its destination",
+        "is_correct": false
+      },
+      {
+        "text": "loss of signal strength as distance increases",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 4.3.1  \nData is transmitted on copper cables as electrical pulses. A detector in the network interface of a destination device must receive a signal that can be successfully decoded to match the signal sent. However, the farther the signal travels, the more it deteriorates. This is referred to as signal attenuation."
+  },
+  {
+    "id": 35,
+    "text": "Refer to the exhibit. An administrator is trying to configure the switch but receives the error message that is displayed in the exhibit. What is the problem?",
+    "images": [
+      "i208399v1n1_Question-1.png"
+    ],
+    "options": [
+      {
+        "text": "The entire command, configure terminal, must be used.",
+        "is_correct": false
+      },
+      {
+        "text": "The administrator is already in global configuration mode.",
+        "is_correct": false
+      },
+      {
+        "text": "The administrator must first enter privileged EXEC mode before issuing the command.",
+        "is_correct": true
+      },
+      {
+        "text": "The administrator must connect via the console port to access global configuration mode.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 2.2.4\n\nIn order to enter global configuration mode, the command configure terminal, or a shortened version such as config t, must be entered from privileged EXEC mode. In this scenario the administrator is in user EXEC mode, as indicated by the > symbol after the hostname. The administrator would need to use the enable command to move into privileged EXEC mode before entering the configure terminal command."
+  },
+  {
+    "id": 36,
+    "text": "Which two protocols operate at the top layer of the TCP/IP protocol suite? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "TCP",
+        "is_correct": false
+      },
+      {
+        "text": "IP",
+        "is_correct": false
+      },
+      {
+        "text": "UDP",
+        "is_correct": false
+      },
+      {
+        "text": "POP",
+        "is_correct": true
+      },
+      {
+        "text": "DNS",
+        "is_correct": true
+      },
+      {
+        "text": "Ethernet",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 3.3.4\n\nThe top layer of the TCP/IP protocol suite is the\u00a0**application layer**, which provides the primary interface for network-aware software to interact with the underlying network infrastructure. Within this model, both\u00a0**DNS (Domain Name System)**\u00a0and\u00a0**POP (Post Office Protocol)**\u00a0function at this highest level to facilitate specific user-facing services, such as translating human-readable domain names into numeric IP addresses and enabling the retrieval of email from mail servers. While other protocols like TCP and UDP operate at the transport layer to manage end-to-end communication, and IP operates at the internet layer to handle routing, DNS and POP are responsible for defining the content and formatting of requests and responses for their respective applications. Therefore, they belong to the application layer, ensuring that data is presented in a format that both the source and destination hosts can process effectively."
+  },
+  {
+    "id": 37,
+    "text": "A company has a file server that shares a folder named Public. The network security policy specifies that the Public folder is assigned Read-Only rights to anyone who can log into the server while the Edit rights are assigned only to the network admin group. Which component is addressed in the AAA network service framework?",
+    "images": [],
+    "options": [
+      {
+        "text": "automation",
+        "is_correct": false
+      },
+      {
+        "text": "accounting",
+        "is_correct": false
+      },
+      {
+        "text": "authentication",
+        "is_correct": false
+      },
+      {
+        "text": "authorization",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 16.3.4  \nAfter a user is successfully authenticated (logged into the server), the authorization is the process of determining what network resources the user can access and what operations (such as read or edit) the user can perform."
+  },
+  {
+    "id": 38,
+    "text": "What three requirements are defined by the protocols used in network communcations to allow message transmission across a network? (Choose three.)",
+    "images": [],
+    "options": [
+      {
+        "text": "message size",
+        "is_correct": true
+      },
+      {
+        "text": "message encoding",
+        "is_correct": true
+      },
+      {
+        "text": "connector specifications",
+        "is_correct": false
+      },
+      {
+        "text": "media selection",
+        "is_correct": false
+      },
+      {
+        "text": "delivery options",
+        "is_correct": true
+      },
+      {
+        "text": "end-device installation",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 3.1.5\n\nNetwork communication protocols establish specific rules and standards to ensure that data is successfully transmitted and understood by both the sender and the receiver. According to the sources, these protocols define several critical requirements for message transmission, including\u00a0**message encoding**, which converts information into an acceptable format for the medium, and\u00a0**message size**, which ensures data is broken into manageable pieces that receiving devices can process. Furthermore, protocols specify\u00a0**delivery options**\u2014such as unicast, multicast, or broadcast\u2014to determine whether a message is intended for a single individual or a broader group of recipients. By standardizing these elements along with message timing and formatting, protocols facilitate effective communication between diverse devices across the network infrastructure."
+  },
+  {
+    "id": 39,
+    "text": "What are two characteristics of IP? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "does not require a dedicated end-to-end connection",
+        "is_correct": true
+      },
+      {
+        "text": "operates independently of the network media",
+        "is_correct": true
+      },
+      {
+        "text": "retransmits packets if errors occur",
+        "is_correct": false
+      },
+      {
+        "text": "re-assembles out of order packets into the correct order at the receiver end",
+        "is_correct": false
+      },
+      {
+        "text": "guarantees delivery of packets",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 8.1.3  \nThe Internet Protocol (IP) is a connectionless, best effort protocol. This means that IP requires no end-to-end connection nor does it guarantee delivery of packets. IP is also media independent, which means it operates independently of the network media carrying the packets."
+  },
+  {
+    "id": 40,
+    "text": "An employee of a large corporation remotely logs into the company using the appropriate username and password. The employee is attending an important video conference with a customer concerning a large sale. It is important for the video quality to be excellent during the meeting. The employee is unaware that after a successful login, the connection to the company ISP failed. The secondary connection, however, activated within seconds. The disruption was not noticed by the employee or other employees.  \nWhat three network characteristics are described in this scenario? (Choose three.)",
+    "images": [],
+    "options": [
+      {
+        "text": "security",
+        "is_correct": true
+      },
+      {
+        "text": "quality of service",
+        "is_correct": true
+      },
+      {
+        "text": "scalability",
+        "is_correct": false
+      },
+      {
+        "text": "powerline networking",
+        "is_correct": false
+      },
+      {
+        "text": "integrity",
+        "is_correct": false
+      },
+      {
+        "text": "fault tolerance",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 1.6.1  \nUsernames and passwords relate to network security. Good quality video, to support video conferencing, relates to prioritizing the video traffic with quality of service (QoS). The fact that a connection to an ISP failed and was then restored but went unnoticed by employees relates to the fault tolerant design of the network."
+  },
+  {
+    "id": 41,
+    "text": "What are two common causes of signal degradation when using UTP cabling? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "improper termination",
+        "is_correct": true
+      },
+      {
+        "text": "low-quality shielding in cable",
+        "is_correct": false
+      },
+      {
+        "text": "installing cables in conduit",
+        "is_correct": false
+      },
+      {
+        "text": "low-quality cable or connectors",
+        "is_correct": true
+      },
+      {
+        "text": "loss of light over long distances",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 4.4.2  \nWhen terminated improperly, each cable is a potential source of physical layer performance degradation."
+  },
+  {
+    "id": 42,
+    "text": "Which subnet would include the address 192.168.1.96 as a usable host address?",
+    "images": [],
+    "options": [
+      {
+        "text": "192.168.1.64/26",
+        "is_correct": true
+      },
+      {
+        "text": "192.168.1.32/27",
+        "is_correct": false
+      },
+      {
+        "text": "192.168.1.32/28",
+        "is_correct": false
+      },
+      {
+        "text": "192.168.1.64/29",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 11.5.2  \nFor the subnet of 192.168.1.64/26, there are 6 bits for host addresses, yielding 64 possible addresses. However, the first and last subnets are the network and broadcast addresses for this subnet. Therefore, the range of host addresses for this subnet is 192.168.1.65 to 192.168.1.126. The other subnets do not contain the address 192.168.1.96 as a valid host address."
+  },
+  {
+    "id": 43,
+    "text": "Refer to the exhibit. On the basis of the output, which two statements about network connectivity are correct? (Choose two.)",
+    "images": [
+      "i275429v1n1_chapter-9-WAN-images2.jpg"
+    ],
+    "options": [
+      {
+        "text": "This host does not have a default gateway configured.",
+        "is_correct": false
+      },
+      {
+        "text": "There are 4 hops between this device and the device at 192.168.100.1.",
+        "is_correct": true
+      },
+      {
+        "text": "There is connectivity between this device and the device at 192.168.100.1.",
+        "is_correct": true
+      },
+      {
+        "text": "The connectivity between these two hosts allows for videoconferencing calls.",
+        "is_correct": false
+      },
+      {
+        "text": "The average transmission time between the two hosts is 2 milliseconds.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 17.4.3  \nThe output displays a successful Layer 3 connection between a host computer and a host at 19.168.100.1. It can be determined that 4 hops exist between them and the average transmission time is 1 milliseconds. Layer 3 connectivity does not necessarily mean that an application can run between the hosts."
+  },
+  {
+    "id": 44,
+    "text": "Which two statements describe how to assess traffic flow patterns and network traffic types using a protocol analyzer? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "Capture traffic on the weekends when most employees are off work.",
+        "is_correct": false
+      },
+      {
+        "text": "Capture traffic during peak utilization times to get a good representation of the different traffic types.",
+        "is_correct": true
+      },
+      {
+        "text": "Only capture traffic in the areas of the network that receive most of the traffic such as the data center.",
+        "is_correct": false
+      },
+      {
+        "text": "Perform the capture on different network segments.",
+        "is_correct": true
+      },
+      {
+        "text": "Only capture WAN traffic because traffic to the web is responsible for the largest amount of traffic on a network.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 17.3.2  \nTraffic flow patterns should be gathered during peak utilization times to get a good representation of the different traffic types. The capture should also be performed on different network segments because some traffic will be local to a particular segment."
+  },
+  {
+    "id": 45,
+    "text": "What is the consequence of configuring a router with the\u00a0_ipv6 unicast-routing_\u00a0global configuration command?\u200b",
+    "images": [],
+    "options": [
+      {
+        "text": "All router interfaces will be automatically activated.",
+        "is_correct": false
+      },
+      {
+        "text": "The IPv6 enabled router interfaces begin sending ICMPv6 Router Advertisement messages.",
+        "is_correct": true
+      },
+      {
+        "text": "Each router interface will generate an IPv6 link-local address.\u200b",
+        "is_correct": false
+      },
+      {
+        "text": "It statically creates a global unicast address on this router.\u200b",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 12.5.1\n\nThe\u00a0**ipv6 unicast-routing**\u00a0global configuration command is a critical step in IPv6 implementation because Cisco routers do not function as IPv6 routers by default. Once this command is issued, the router joins the all-routers multicast group and its IPv6-enabled interfaces begin transmitting\u00a0**ICMPv6 Router Advertisement (RA)**\u00a0messages periodically or in response to host solicitations. These RA messages are essential for dynamic address allocation, as they provide neighboring hosts with vital information such as the network prefix, prefix length, and the default gateway address. While link-local addresses are generated automatically when IPv6 is enabled on an interface, the global unicast routing command is specifically what triggers the router to begin its active role in directing IPv6 traffic and facilitating stateless address autoconfiguration (SLAAC)."
+  },
+  {
+    "id": 46,
+    "text": "Which three layers of the OSI model map to the application layer of the TCP/IP model? (Choose three.)",
+    "images": [],
+    "options": [
+      {
+        "text": "application",
+        "is_correct": true
+      },
+      {
+        "text": "network",
+        "is_correct": false
+      },
+      {
+        "text": "data link",
+        "is_correct": false
+      },
+      {
+        "text": "session",
+        "is_correct": true
+      },
+      {
+        "text": "presentation",
+        "is_correct": true
+      },
+      {
+        "text": "transport",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 15.1.1  \nThe TCP/IP model consists of four layers: application, transport, internet, and network access. The OSI model consists of seven layers: application, presentation, session, transport, network, data link, and physical. The top three layers of the OSI model: application, presentation, and session map to the application layer of the TCP/IP model."
+  },
+  {
+    "id": 47,
+    "text": "Refer to the exhibit. If PC1 is sending a packet to PC2 and routing has been configured between the two routers, what will R1 do with the Ethernet frame header attached by PC1?",
+    "images": [
+      "i271152v1n1_271152.png"
+    ],
+    "options": [
+      {
+        "text": "nothing, because the router has a route to the destination network",
+        "is_correct": false
+      },
+      {
+        "text": "open the header and use it to determine whether the data is to be sent out S0/0/0",
+        "is_correct": false
+      },
+      {
+        "text": "open the header and replace the destination MAC address with a new one",
+        "is_correct": false
+      },
+      {
+        "text": "remove the Ethernet header and configure a new Layer 2 header before sending it out S0/0/0",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 6.1.3  \nWhen PC1 forms the various headers attached to the data one of those headers is the Layer 2 header. Because PC1 connects to an Ethernet network, an Ethernet header is used. The source MAC address will be the MAC address of PC1 and the destination MAC address will be that of G0/0 on R1. When R1 gets that information, the router removes the Layer 2 header and creates a new one for the type of network the data will be placed onto (the serial link)."
+  },
+  {
+    "id": 48,
+    "text": "What will happen if the default gateway address is incorrectly configured on a host?",
+    "images": [],
+    "options": [
+      {
+        "text": "The host cannot communicate with other hosts in the local network.",
+        "is_correct": false
+      },
+      {
+        "text": "The host cannot communicate with hosts in other networks.",
+        "is_correct": true
+      },
+      {
+        "text": "A ping from the host to 127.0.0.1 would not be successful.",
+        "is_correct": false
+      },
+      {
+        "text": "The host will have to use ARP to determine the correct address of the default gateway.",
+        "is_correct": false
+      },
+      {
+        "text": "The switch will not forward packets initiated by the host.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 10.3.1\n\nWhen a host needs to send a message to another host located on the same network, it can forward the message directly. However, when a host needs to send a message to a remote network, it must use the router, also known as the default gateway. This is because the data link frame address of the remote destination host cannot be used directly. Instead, the IP packet has to be sent to the router (default gateway) and the router will forward the packet toward its destination. Therefore, if the default gateway is incorrectly configured, the host can communicate with other hosts on the same network, but not with hosts on remote networks."
+  },
+  {
+    "id": 49,
+    "text": "What are two features of ARP? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "When a host is encapsulating a packet into a frame, it refers to the MAC address table to determine the mapping of IP addresses to MAC addresses.",
+        "is_correct": false
+      },
+      {
+        "text": "An ARP request is sent to all devices on the Ethernet LAN and contains the IP address of the destination host and its multicast MAC address.",
+        "is_correct": false
+      },
+      {
+        "text": "If a host is ready to send a packet to a local destination device and it has the IP address but not the MAC address of the destination, it generates an ARP broadcast.",
+        "is_correct": true
+      },
+      {
+        "text": "If no device responds to the ARP request, then the originating node will broadcast the data packet to all devices on the network segment.",
+        "is_correct": false
+      },
+      {
+        "text": "If a device receiving an ARP request has the destination IPv4 address, it responds with an ARP reply.",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 9.2.2\n\nWhen a node encapsulates a data packet into a frame, it needs the destination MAC address. First it determines if the destination device is on the local network or on a remote network. Then it checks the ARP table (not the MAC table) to see if a pair of IP address and MAC address exists for either the destination IP address (if the destination host is on the local network) or the default gateway IP address (if the destination host is on a remote network). If the match does not exist, it generates an ARP broadcast to seek the IP address to MAC address resolution. Because the destination MAC address is unknown, the ARP request is broadcast with the MAC address FFFF.FFFF.FFFF. Either the destination device or the default gateway will respond with its MAC address, which enables the sending node to assemble the frame. If no device responds to the ARP request, then the originating node will discard the packet because a frame cannot be created."
+  },
+  {
+    "id": 50,
+    "text": "A network administrator is adding a new LAN to a branch office. The new LAN must support 90 connected devices. What is the smallest network mask that the network administrator can use for the new network?",
+    "images": [],
+    "options": [
+      {
+        "text": "255.255.255.128",
+        "is_correct": true
+      },
+      {
+        "text": "255.255.255.240",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.248",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.224",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 11.7.2\n\nTo support a LAN with 90 connected devices, the network administrator must select a subnet mask that provides a sufficient number of usable host addresses while minimizing wasted address space. The number of usable hosts is calculated using the formula 2_n_\u22122, where\u00a0_n_\u00a0represents the number of host bits remaining in the mask. A subnet mask of\u00a0**255.255.255.128**\u00a0(which corresponds to a /25 prefix) leaves 7 bits for the host portion, providing\u00a0**126 usable host addresses**. This is the most efficient (smallest) mask among the provided choices because the next tighter mask, 255.255.255.224 (/27), only provides 30 usable addresses, which is insufficient for the 90 required devices. By utilizing the /25 mask, the administrator ensures that the branch office requirements are met while adhering to the principle of maximizing available subnets by minimizing unused IP addresses."
+  },
+  {
+    "id": 51,
+    "text": "What are two ICMPv6 messages that are not present in ICMP for IPv4? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "Neighbor Solicitation",
+        "is_correct": true
+      },
+      {
+        "text": "Destination Unreachable",
+        "is_correct": false
+      },
+      {
+        "text": "Host Confirmation",
+        "is_correct": false
+      },
+      {
+        "text": "Time Exceeded",
+        "is_correct": false
+      },
+      {
+        "text": "Router Advertisement",
+        "is_correct": true
+      },
+      {
+        "text": "Route Redirection",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 13.1.5\n\nWhile ICMPv6 maintains several error and informational messages common to ICMPv4\u2014such as Destination Unreachable and Time Exceeded\u2014it introduces enhanced functionality through the Neighbor Discovery Protocol (NDP). According to the sources, specific messages including\u00a0**Neighbor Solicitation**\u00a0and\u00a0**Router Advertisement**\u00a0are unique to ICMPv6 and are utilized to facilitate critical network processes like address resolution, duplicate address detection, and dynamic address allocation. These new messaging types allow IPv6-enabled devices to discover local routers and resolve MAC addresses for known IPv6 addresses more efficiently than the broadcast-based resolution methods used in IPv4 environments."
+  },
+  {
+    "id": 52,
+    "text": "A client packet is received by a server. The packet has a destination port number of 80. What service is the client requesting?",
+    "images": [],
+    "options": [
+      {
+        "text": "DHCP",
+        "is_correct": false
+      },
+      {
+        "text": "SMTP",
+        "is_correct": false
+      },
+      {
+        "text": "DNS",
+        "is_correct": false
+      },
+      {
+        "text": "HTTP",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 14.4.3\n\nThe transport layer uses port numbers to identify specific applications and services. According to the well-known port assignments,\u00a0**port 80**\u00a0is reserved for\u00a0**Hypertext Transfer Protocol (HTTP)**\u00a0web services. When a server receives a packet with port 80 as the destination, it identifies the request as a client seeking to access web content, such as HTML pages. This standardized numbering allows the server to simultaneously handle multiple services, distinguishing web traffic from other requests like DNS (port 53) or SMTP (port 25)."
+  },
+  {
+    "id": 53,
+    "text": "What is an advantage for small organizations of adopting IMAP instead of POP?",
+    "images": [],
+    "options": [
+      {
+        "text": "POP only allows the client to store messages in a centralized way, while IMAP allows distributed storage.",
+        "is_correct": false
+      },
+      {
+        "text": "Messages are kept in the mail servers until they are manually deleted from the email client.",
+        "is_correct": true
+      },
+      {
+        "text": "When the user connects to a POP server, copies of the messages are kept in the mail server for a short time, but IMAP keeps them for a long time.",
+        "is_correct": false
+      },
+      {
+        "text": "IMAP sends and retrieves email, but POP only retrieves email.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 15.3.4  \nIMAP and POP are protocols that are used to retrieve email messages. The advantage of using IMAP instead of POP is that when the user connects to an IMAP-capable server, copies of the messages are downloaded to the client application. IMAP then stores the email messages on the server until the user manually deletes those messages."
+  },
+  {
+    "id": 54,
+    "text": "A technician can ping the IP address of the web server of a remote company but cannot successfully ping the URL address of the same web server. Which software utility can the technician use to diagnose the problem?",
+    "images": [],
+    "options": [
+      {
+        "text": "tracert",
+        "is_correct": false
+      },
+      {
+        "text": "ipconfig",
+        "is_correct": false
+      },
+      {
+        "text": "netstat",
+        "is_correct": false
+      },
+      {
+        "text": "nslookup",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 15.4.4  \nTraceroute (tracert) is a utility that generates a list of hops that were successfully reached along the path from source to destination.This list can provide important verification and troubleshooting information. The ipconfig utility is used to display the IP configuration settings on a Windows PC. The Netstat utility is used to identify which active TCP connections are open and running on a networked host. Nslookup is a utility that allows the user to manually query the name servers to resolve a given host name. This utility can also be used to troubleshoot name resolution issues and to verify the current status of the name servers."
+  },
+  {
+    "id": 55,
+    "text": "Which two functions are performed at the LLC sublayer of the OSI Data Link Layer to facilitate Ethernet communication? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "implements CSMA/CD over legacy shared half-duplex media",
+        "is_correct": false
+      },
+      {
+        "text": "enables IPv4 and IPv6 to utilize the same physical medium",
+        "is_correct": true
+      },
+      {
+        "text": "integrates Layer 2 flows between 10 Gigabit Ethernet over fiber and 1 Gigabit Ethernet over copper",
+        "is_correct": false
+      },
+      {
+        "text": "implements a process to delimit fields within an Ethernet 2 frame",
+        "is_correct": false
+      },
+      {
+        "text": "places information in the Ethernet frame that identifies which network layer protocol is being encapsulated by the frame",
+        "is_correct": true
+      },
+      {
+        "text": "responsible for internal structure of Ethernet frame",
+        "is_correct": false
+      },
+      {
+        "text": "applies source and destination MAC addresses to Ethernet frame",
+        "is_correct": false
+      },
+      {
+        "text": "handles communication between upper layer networking software and Ethernet NIC hardware",
+        "is_correct": true
+      },
+      {
+        "text": "adds Ethernet control information to network protocol data",
+        "is_correct": true
+      },
+      {
+        "text": "implements trailer with frame check sequence for error detection",
+        "is_correct": false
+      },
+      {
+        "text": "integrates Layer 2 flows between 10 Gigabit Ethernet over fiber and 1 Gigabit Ethernet over copper",
+        "is_correct": false
+      },
+      {
+        "text": "places information in the Ethernet frame that identifies which network layer protocol is being encapsulated by the frame",
+        "is_correct": true
+      },
+      {
+        "text": "implements CSMA/CD over legacy shared half-duplex media",
+        "is_correct": false
+      },
+      {
+        "text": "adds Ethernet control information to network protocol data",
+        "is_correct": true
+      },
+      {
+        "text": "applies source and destination MAC addresses to Ethernet frame",
+        "is_correct": false
+      },
+      {
+        "text": "enables IPv4 and IPv6 to utilize the same physical medium",
+        "is_correct": true
+      },
+      {
+        "text": "adds Ethernet control information to network protocol data",
+        "is_correct": true
+      },
+      {
+        "text": "applies source and destination MAC addresses to Ethernet frame",
+        "is_correct": false
+      },
+      {
+        "text": "responsible for the internal structure of Ethernet frame",
+        "is_correct": false
+      },
+      {
+        "text": "implements trailer with frame check sequence for error detection",
+        "is_correct": false
+      },
+      {
+        "text": "enables IPv4 and IPv6 to utilize the same physical medium",
+        "is_correct": true
+      },
+      {
+        "text": "applies source and destination MAC addresses to Ethernet frame",
+        "is_correct": false
+      },
+      {
+        "text": "integrates Layer 2 flows between 10 Gigabit Ethernet over fiber and 1 Gigabit Ethernet over copper",
+        "is_correct": false
+      },
+      {
+        "text": "handles communication between upper layer networking software and Ethernet NIC hardware",
+        "is_correct": true
+      },
+      {
+        "text": "responsible for internal structure of Ethernet frame",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 6.1.2\n\nThe data link layer is actually divided into two sublayers:\n\n+ Logical Link Control (LLC): This upper sublayer defines the software processes that provide services to the network layer protocols. It places information in the frame that identifies which network layer protocol is being used for the frame. This information allows multiple Layer 3 protocols, such as IPv4 and IPv6, to utilize the same network interface and media.  \n+ Media Access Control (MAC): This lower sublayer defines the media access processes performed by the hardware. It provides data link layer addressing and delimiting of data according to the physical signaling requirements of the medium and the type of data link layer protocol in use."
+  },
+  {
+    "id": 56,
+    "text": "The global configuration command\u00a0_ip default-gateway 172.16.100.1_\u00a0is applied to a switch. What is the effect of this command?",
+    "images": [],
+    "options": [
+      {
+        "text": "The switch can communicate with other hosts on the 172.16.100.0 network.",
+        "is_correct": false
+      },
+      {
+        "text": "The switch can be remotely managed from a host on another network.",
+        "is_correct": true
+      },
+      {
+        "text": "The switch is limited to sending and receiving frames to and from the gateway 172.16.100.1.",
+        "is_correct": false
+      },
+      {
+        "text": "The switch will have a management interface with the address 172.16.100.1.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 10.3.2  \nA default gateway address is typically configured on all devices to allow them to communicate beyond just their local network.In a switch this is achieved using the command ip default-gateway <ip address>."
+  },
+  {
+    "id": 57,
+    "text": "What happens when the\u00a0_transport input ssh_\u00a0command is entered on the switch vty lines?",
+    "images": [],
+    "options": [
+      {
+        "text": "The SSH client on the switch is enabled.",
+        "is_correct": false
+      },
+      {
+        "text": "The switch requires a username/password combination for remote access.",
+        "is_correct": false
+      },
+      {
+        "text": "Communication between the switch and remote users is encrypted.",
+        "is_correct": true
+      },
+      {
+        "text": "The switch requires remote connections via a proprietary client software.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 16.4.4  \nThe\u00a0**transport input ssh**\u00a0command when entered on the switch vty (virtual terminal lines) will encrypt all inbound controlled telnet connections."
+  },
+  {
+    "id": 58,
+    "text": "Match the type of threat with the cause. (Not all options are used.)",
+    "images": [
+      "2024-11-19_103653.jpg"
+    ],
+    "options": [],
+    "explanation": "Topic 16.1.3"
+  },
+  {
+    "id": 59,
+    "text": "A disgruntled employee is using some free wireless networking tools to determine information about the enterprise wireless networks. This person is planning on using this information to hack the wireless network. What type of attack is this?",
+    "images": [],
+    "options": [
+      {
+        "text": "DoS",
+        "is_correct": false
+      },
+      {
+        "text": "access",
+        "is_correct": false
+      },
+      {
+        "text": "reconnaissance",
+        "is_correct": true
+      },
+      {
+        "text": "Trojan horse",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 16.2.2  \nA reconnaissance attack is the unauthorized discovery and documentation of various computing networks, network systems, resources, applications, services, or vulnerabilities."
+  },
+  {
+    "id": 60,
+    "text": "What service is provided by HTTP?",
+    "images": [],
+    "options": [
+      {
+        "text": "Uses encryption to secure the exchange of text, graphic images, sound, and video on the web.",
+        "is_correct": false
+      },
+      {
+        "text": "Allows for data transfers between a client and a file server.",
+        "is_correct": false
+      },
+      {
+        "text": "An application that allows real-time chatting among remote users.",
+        "is_correct": false
+      },
+      {
+        "text": "A basic set of rules for exchanging text, graphic images, sound, video, and other multimedia files on the web.",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 15.3.1\n\nThe\u00a0**Hypertext Transfer Protocol (HTTP)**\u00a0is an application layer protocol that defines a specific set of rules for how web browsers (clients) and web servers interact to exchange information across the World Wide Web. It governs the\u00a0**content and formatting**\u00a0of requests and responses, allowing for the successful delivery of various multimedia files, including text, graphic images, sound, and video. Unlike HTTPS, which adds a layer of encryption for security, standard HTTP transmits data in plaintext and relies on the request/response model\u2014such as using GET messages to retrieve HTML pages\u2014to facilitate web communication."
+  },
+  {
+    "id": 61,
+    "text": "A client packet is received by a server. The packet has a destination port number of 67. What service is the client requesting?",
+    "images": [],
+    "options": [
+      {
+        "text": "FTP",
+        "is_correct": false
+      },
+      {
+        "text": "DHCP",
+        "is_correct": true
+      },
+      {
+        "text": "Telnet",
+        "is_correct": false
+      },
+      {
+        "text": "SSH",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 14.4.3\n\nThe transport layer uses port numbers to identify specific applications and services. According to the IANA assignments for well-known ports,\u00a0**port 67**\u00a0is reserved for the\u00a0**Dynamic Host Configuration Protocol (DHCP) server**\u00a0using the UDP protocol. When a server receives a packet with this destination port, it identifies the request as a client seeking to automatically acquire an IP configuration, including an IP address, subnet mask, and default gateway. While port 68 is used by the DHCP client to receive responses, port 67 is the standard destination for requests sent toward the server."
+  },
+  {
+    "id": 62,
+    "text": "What are two problems that can be caused by a large number of ARP request and reply messages? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "Switches become overloaded because they concentrate all the traffic from the attached subnets.",
+        "is_correct": false
+      },
+      {
+        "text": "The ARP request is sent as a broadcast, and will flood the entire subnet.",
+        "is_correct": true
+      },
+      {
+        "text": "The network may become overloaded because ARP reply messages have a very large payload due to the 48-bit MAC address and 32-bit IP address that they contain.",
+        "is_correct": false
+      },
+      {
+        "text": "A large number of ARP request and reply messages may slow down the switching process, leading the switch to make many changes in its MAC table.",
+        "is_correct": false
+      },
+      {
+        "text": "All ARP request messages must be processed by all nodes on the local network.",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 9.2.8  \nARP requests are sent as broadcasts:  \n(1) All nodes will receive them, and they will be processed by software, interrupting the CPU.  \n(2) The switch forwards (floods) Layer 2 broadcasts to all ports.\n\nA switch does not change its MAC table based on ARP request or reply messages. The switch populates the MAC table using the source MAC address of all frames. The ARP payload is very small and does not overload the switch."
+  },
+  {
+    "id": 63,
+    "text": "A group of Windows PCs in a new subnet has been added to an Ethernet network. When testing the connectivity, a technician finds that these PCs can access local network resources but not the Internet resources. To troubleshoot the problem, the technician wants to initially confirm the IP address and DNS configurations on the PCs, and also verify connectivity to the local router. Which three Windows CLI commands and utilities will provide the necessary information? (Choose three.)",
+    "images": [],
+    "options": [
+      {
+        "text": "netsh interface ipv6 show neighbor",
+        "is_correct": false
+      },
+      {
+        "text": "arp -a",
+        "is_correct": false
+      },
+      {
+        "text": "tracert",
+        "is_correct": false
+      },
+      {
+        "text": "ping",
+        "is_correct": true
+      },
+      {
+        "text": "ipconfig",
+        "is_correct": true
+      },
+      {
+        "text": "nslookup",
+        "is_correct": true
+      },
+      {
+        "text": "telnet",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 17.5.1\n\nThe ipconfig and nslookup commands will provide initial IP address and DNS configuration information to the technicians and determine if DHCP is assigning correct information to the PCs. The ping utility would be used to verify, or not, connectivity to the default gateway (router) using the configured default gateway address, or using the known correct default gateway address if these are found to be different. The arp -a or netsh interface ipv6 show neighbor commands could be used if the problem is then suspected to be an IP address to MAC address mapping issue. The telnet and tracert utilities could be used to determine where the problem was located in the network if the default gateway configuration was found to be correct."
+  },
+  {
+    "id": 64,
+    "text": "During the process of forwarding traffic, what will the router do immediately after matching the destination IP address to a network on a directly connected routing table entry?",
+    "images": [],
+    "options": [
+      {
+        "text": "analyze the destination IP address",
+        "is_correct": false
+      },
+      {
+        "text": "switch the packet to the directly connected interface",
+        "is_correct": true
+      },
+      {
+        "text": "look up the next-hop address for the packet",
+        "is_correct": false
+      },
+      {
+        "text": "discard the traffic after consulting the route table",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 8.5.1  \nA router receives a packet on an interface and looks at the destination IP address. It consults its routing table and matches the destination IP address to a routing table entry. The router then discovers that it has to send the packet to the next-hop address or out to a directly connected interface. When the destination address is on a directly connected interface, the packet is switched over to that interface."
+  },
+  {
+    "id": 65,
+    "text": "What characteristic describes antispyware?",
+    "images": [],
+    "options": [
+      {
+        "text": "applications that protect end devices from becoming infected with malicious software",
+        "is_correct": true
+      },
+      {
+        "text": "a network device that filters access and traffic coming into a network",
+        "is_correct": false
+      },
+      {
+        "text": "software on a router that filters traffic based on IP addresses or applications",
+        "is_correct": false
+      },
+      {
+        "text": "a tunneling protocol that provides remote users with secure access into the network of an organization",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 1.8.2\n\nAntispyware refers to specialized\u00a0**applications designed to protect end devices**\u2014such as PCs, laptops, and smartphones\u2014from being compromised by\u00a0**malicious software**. While other security tools like firewalls or VPNs focus on filtering network traffic or creating secure tunnels, antispyware operates at the host level to detect and prevent software that secretly collects information about the user. It is considered a fundamental security component for both home and corporate networks, often implemented alongside antivirus software as part of a layered defense strategy to maintain device integrity."
+  },
+  {
+    "id": 66,
+    "text": "A network administrator needs to keep the user ID, password, and session contents private when establishing remote CLI connectivity with a switch to manage it. Which access method should be chosen?",
+    "images": [],
+    "options": [
+      {
+        "text": "Telnet",
+        "is_correct": false
+      },
+      {
+        "text": "AUX",
+        "is_correct": false
+      },
+      {
+        "text": "SSH",
+        "is_correct": true
+      },
+      {
+        "text": "Console",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 2.1.4\n\n**SSH (Secure Shell)**\u00a0is the recommended method for establishing a remote CLI connection because it utilizes\u00a0**encryption**\u00a0to ensure that user IDs, passwords, and all session contents remain private and unreadable if intercepted. In contrast,\u00a0**Telnet**\u00a0is considered insecure because it transmits all data, including login credentials, in\u00a0**plaintext**. While the\u00a0**Console**\u00a0and\u00a0**AUX**\u00a0ports provide administrative access, they are primarily intended for out-of-band management rather than secure remote connectivity over a standard IP network."
+  },
+  {
+    "id": 67,
+    "text": "What are the two most effective ways to defend against malware? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "Implement a VPN.",
+        "is_correct": false
+      },
+      {
+        "text": "Implement network firewalls.",
+        "is_correct": false
+      },
+      {
+        "text": "Implement RAID.",
+        "is_correct": false
+      },
+      {
+        "text": "Implement strong passwords.",
+        "is_correct": false
+      },
+      {
+        "text": "Update the operating system and other application software.",
+        "is_correct": true
+      },
+      {
+        "text": "Install and update antivirus software.",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 16.3.3  \nA cybersecurity specialist must be aware of the technologies and measures that are used as countermeasures to protect the organization from threats and vulnerabilities."
+  },
+  {
+    "id": 68,
+    "text": "Which type of security threat would be responsible if a spreadsheet add-on disables the local software firewall?",
+    "images": [],
+    "options": [
+      {
+        "text": "brute-force attack",
+        "is_correct": false
+      },
+      {
+        "text": "Trojan horse",
+        "is_correct": true
+      },
+      {
+        "text": "DoS",
+        "is_correct": false
+      },
+      {
+        "text": "buffer overflow",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 16.2.1  \nA Trojan horse is software that does something harmful, but is hidden in legitimate software code. A denial of service (DoS) attack results in interruption of network services to users, network devices, or applications. A brute-force attack commonly involves trying to access a network device. A buffer overflow occurs when a program attempts to store more data in a memory location than it can hold."
+  },
+  {
+    "id": 69,
+    "text": "Which frame field is created by a source node and used by a destination node to ensure that a transmitted data signal has not been altered by interference, distortion, or signal loss?",
+    "images": [],
+    "options": [
+      {
+        "text": "User Datagram Protocol field",
+        "is_correct": false
+      },
+      {
+        "text": "transport layer error check field",
+        "is_correct": false
+      },
+      {
+        "text": "flow control field",
+        "is_correct": false
+      },
+      {
+        "text": "frame check sequence field",
+        "is_correct": true
+      },
+      {
+        "text": "error correction process field",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 6.3.2\n\nThe\u00a0**frame check sequence (FCS)**\u00a0field is a critical part of the data link layer frame trailer used for\u00a0**error detection**. During the encapsulation process, a source node performs a mathematical calculation known as a\u00a0**cyclic redundancy check (CRC)**\u00a0on the frame\u2019s contents and places the resulting value into the FCS field. The destination node performs the same calculation upon receiving the frame; if the results do not match the value in the FCS field, it indicates that the data has been altered during transmission. This alteration is often caused by external physical factors such as\u00a0**interference, distortion, or signal loss**\u00a0occurring on the network media. By identifying these discrepancies, the data link layer can reject and discard corrupt frames to ensure that only valid data is passed up to the higher layers of the protocol stack."
+  },
+  {
+    "id": 70,
+    "text": "A network administrator is adding a new LAN to a branch office. The new LAN must support 4 connected devices. What is the smallest network mask that the network administrator can use for the new network?",
+    "images": [],
+    "options": [
+      {
+        "text": "255.255.255.248",
+        "is_correct": true
+      },
+      {
+        "text": "255.255.255.0",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.128",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.192",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 11.7.2\n\nTo support a LAN with 4 connected devices, the network administrator must select a subnet mask that provides a sufficient number of usable host addresses while minimizing wasted address space. The number of usable hosts is calculated using the formula 2_n_\u22122, where\u00a0_n_\u00a0represents the number of host bits remaining in the mask. A subnet mask of\u00a0**255.255.255.248**\u00a0(which corresponds to a\u00a0**/29 prefix**) leaves 3 bits for the host portion, providing\u00a0**6 usable host addresses**. This is the most efficient (smallest) mask among the choices because it satisfies the requirement for 4 devices while leaving fewer unused addresses compared to 255.255.255.192 (/26), 255.255.255.128 (/25), or 255.255.255.0 (/24), which provide 62, 126, and 254 usable addresses respectively."
+  },
+  {
+    "id": 71,
+    "text": "What service is provided by POP3?",
+    "images": [],
+    "options": [
+      {
+        "text": "Retrieves email from the server by downloading the email to the local mail application of the client.",
+        "is_correct": true
+      },
+      {
+        "text": "An application that allows real-time chatting among remote users.",
+        "is_correct": false
+      },
+      {
+        "text": "Allows remote access to network devices and servers.",
+        "is_correct": false
+      },
+      {
+        "text": "Uses encryption to provide secure remote access to network devices and servers.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 15.3.4\n\nThe\u00a0**Post Office Protocol version 3 (POP3)**\u00a0is an application layer protocol designed to enable email clients to\u00a0**retrieve messages**\u00a0from a mail server. According to the sources, the default operation of POP3 is to\u00a0**download the email**\u00a0to the client\u2019s local application and then\u00a0**delete it from the server**. This service operates over\u00a0**TCP port 110**\u00a0and is specifically intended for message retrieval, distinguishing it from SMTP, which is used for sending mail, and IMAP, which typically maintains messages on the server."
+  },
+  {
+    "id": 72,
+    "text": "What two security solutions are most likely to be used only in a corporate environment? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "antispyware",
+        "is_correct": false
+      },
+      {
+        "text": "virtual private networks",
+        "is_correct": true
+      },
+      {
+        "text": "intrusion prevention systems",
+        "is_correct": true
+      },
+      {
+        "text": "strong passwords",
+        "is_correct": false
+      },
+      {
+        "text": "antivirus software",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 1.8.2\n\nWhile basic security measures like antivirus, antispyware, and firewall filtering are implemented in both home and corporate environments,\u00a0**corporate networks**\u00a0have advanced requirements due to their complexity. According to the sources,\u00a0**intrusion prevention systems (IPS)**\u00a0are specifically used in these larger environments to identify and stop fast-spreading threats like zero-day attacks. Similarly,\u00a0**virtual private networks (VPN)**\u00a0are corporate-level solutions that provide remote workers with secure, encrypted access into the organization\u2019s private network. These components are part of a layered\u00a0**defense-in-depth**\u00a0approach used to protect vital business assets."
+  },
+  {
+    "id": 73,
+    "text": "What characteristic describes antivirus software?",
+    "images": [],
+    "options": [
+      {
+        "text": "applications that protect end devices from becoming infected with malicious software",
+        "is_correct": true
+      },
+      {
+        "text": "a network device that filters access and traffic coming into a network",
+        "is_correct": false
+      },
+      {
+        "text": "a tunneling protocol that provides remote users with secure access into the network of an organization",
+        "is_correct": false
+      },
+      {
+        "text": "software on a router that filters traffic based on IP addresses or applications",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 1.8.2\n\nAntivirus and antispyware are\u00a0**applications**\u00a0used to\u00a0**protect end devices**\u00a0(such as PCs, laptops, and smartphones) from being compromised or\u00a0**infected with malicious software**. These tools are considered basic security components for both home and small office networks and are often required by corporate security policies to maintain endpoint integrity. While other security measures like firewalls or VPNs focus on network-level protection, antivirus software operates directly on the host to mitigate threats from viruses, worms, and other malware."
+  },
+  {
+    "id": 74,
+    "text": "What mechanism is used by a router to prevent a received IPv4 packet from traveling endlessly on a network?",
+    "images": [],
+    "options": [
+      {
+        "text": "It checks the value of the TTL field and if it is 0, it discards the packet and sends a Destination Unreachable message to the source host.",
+        "is_correct": false
+      },
+      {
+        "text": "It checks the value of the TTL field and if it is 100, it discards the packet and sends a Destination Unreachable message to the source host.",
+        "is_correct": false
+      },
+      {
+        "text": "It decrements the value of the TTL field by 1 and if the result is 0, it discards the packet and sends a Time Exceeded message to the source host.",
+        "is_correct": true
+      },
+      {
+        "text": "It increments the value of the TTL field by 1 and if the result is 100, it discards the packet and sends a Parameter Problem message to the source host.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 8.2.2\n\nTo prevent an IPv4 packet to travel in the network endlessly, TCP/IP protocols use ICMPv4 protocol to provide feedback about issues. When a router receives a packet and decrements the TTL field in the IPv4 packet by 1 and if the result is zero, it discards the packet and sends a Time Exceeded message to the source host."
+  },
+  {
+    "id": 75,
+    "text": "A client packet is received by a server. The packet has a destination port number of 69. What service is the client requesting?",
+    "images": [],
+    "options": [
+      {
+        "text": "DNS",
+        "is_correct": false
+      },
+      {
+        "text": "DHCP",
+        "is_correct": false
+      },
+      {
+        "text": "SMTP",
+        "is_correct": false
+      },
+      {
+        "text": "TFTP",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 14.4.3\n\nThe transport layer uses\u00a0**port numbers**\u00a0to identify and direct data to specific applications or services on a host. According to the standard assignments for well-known ports,\u00a0**port 69**\u00a0is reserved for the\u00a0**Trivial File Transfer Protocol (TFTP)**. TFTP is a simple, connectionless protocol that utilizes\u00a0**UDP**\u00a0for best-effort, unacknowledged file delivery, requiring less overhead than FTP. When a server receives a packet with destination port 69, it identifies the request as a client seeking to use this specific file transfer service."
+  },
+  {
+    "id": 76,
+    "text": "An administrator defined a local user account with a secret password on router R1 for use with SSH. Which three additional steps are required to configure R1 to accept only encrypted SSH connections? (Choose three.)",
+    "images": [],
+    "options": [
+      {
+        "text": "Configure DNS on the router.",
+        "is_correct": false
+      },
+      {
+        "text": "Generate two-way pre-shared keys.",
+        "is_correct": false
+      },
+      {
+        "text": "Configure the IP domain name on the router.",
+        "is_correct": true
+      },
+      {
+        "text": "Generate the SSH keys.",
+        "is_correct": true
+      },
+      {
+        "text": "Enable inbound vty SSH sessions.",
+        "is_correct": true
+      },
+      {
+        "text": "Enable inbound vty Telnet sessions.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 16.4.4\n\nTo successfully transition a router from insecure Telnet to encrypted SSH, specific configuration steps must be followed according to the sources. Since the local user account is already created, the next requirement is to\u00a0**configure the IP domain name**, which is essential for the key generation process. The administrator must then\u00a0**generate the SSH keys**\u00a0(typically RSA keys) using the crypto key generate rsa command to provide the foundation for session encryption. Finally, the VTY lines must be updated to\u00a0**enable inbound SSH sessions**\u00a0via the transport input ssh command. This last step is crucial because it ensures the router\u00a0**only**\u00a0accepts encrypted connections and rejects insecure plaintext protocols like Telnet."
+  },
+  {
+    "id": 77,
+    "text": "Which two functions are performed at the MAC sublayer of the OSI Data Link Layer to facilitate Ethernet communication? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "handles communication between upper layer networking software and Ethernet NIC hardware",
+        "is_correct": false
+      },
+      {
+        "text": "implements trailer with frame check sequence for error detection",
+        "is_correct": false
+      },
+      {
+        "text": "places information in the Ethernet frame that identifies which network layer protocol is being encapsulated by the frame",
+        "is_correct": false
+      },
+      {
+        "text": "implements a process to delimit fields within an Ethernet 2 frame",
+        "is_correct": false
+      },
+      {
+        "text": "adds Ethernet control information to network protocol data",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 6.1.2\n\nThe OSI data link layer is divided into two sublayers:\u00a0**LLC**\u00a0and\u00a0**MAC**. The\u00a0**MAC (Media Access Control) sublayer**\u00a0is responsible for data encapsulation and media access control. Its data encapsulation functions include\u00a0**frame delimiting**, which uses bits to identify and synchronize fields within a frame, and\u00a0**error detection**, which involves adding a trailer with a\u00a0**frame check sequence (FCS)**\u00a0to identify transmission errors. Other functions, such as identifying the network layer protocol or handling communication between upper-layer software and hardware, are performed by the\u00a0**LLC**\u00a0sublayer.\n\n**Case 2:**\n\n- places information in the Ethernet frame that identifies which network layer protocol is being encapsulated by the frame\n- adds Ethernet control information to network protocol data\n- responsible for internal structure of Ethernet frame\n- enables IPv4 and IPv6 to utilize the same physical medium\n- implements trailer with frame check sequence for error detection\n\n**Explanation:**\u00a0Topic 7.1.3\n\nThe\u00a0**MAC (Media Access Control) sublayer**\u00a0is responsible for hardware-based data encapsulation and media access. Its specific encapsulation functions include defining the\u00a0**internal structure of the Ethernet frame**\u00a0and providing\u00a0**error detection**\u00a0by implementing a trailer that contains the\u00a0**Frame Check Sequence (FCS)**. Other tasks, such as identifying the encapsulated network layer protocol or enabling IPv4 and IPv6 to share the same physical medium, are functions performed by the\u00a0**LLC (Logical Link Control) sublayer**.\n\n**Case 3:**\n\n- integrates Layer 2 flows between 10 Gigabit Ethernet over fiber and 1 Gigabit Ethernet over copper\n- enables IPv4 and IPv6 to utilize the same physical medium\n- handles communication between upper layer networking software and Ethernet NIC hardware\n- adds Ethernet control information to network protocol data\n- implements CSMA/CD over legacy shared half-duplex media\n\n**Case 4:**\n\n- applies delimiting of Ethernet frame fields to synchronize communication between nodes\n- places information in the Ethernet frame that identifies which network layer protocol is being encapsulated by the frame\n- adds Ethernet control information to network protocol data\n- implements trailer with frame check sequence for error detection\n- handles communication between upper layer networking software and Ethernet NIC hardware\n\n**Case 5:**\n\n- applies delimiting of Ethernet frame fields to synchronize communication between nodes\n- applies source and destination MAC addresses to Ethernet frame\n- places information in the Ethernet frame that identifies which network layer protocol is being encapsulated by the frame\n- handles communication between upper layer networking software and Ethernet NIC hardware\n- adds Ethernet control information to network protocol data\n\n**Explanation:**\u00a0Topic 6.1.2"
+  },
+  {
+    "id": 78,
+    "text": "An IPv6 enabled device sends a data packet with the destination address of FF02::2. What is the target of this packet?\u200b",
+    "images": [],
+    "options": [
+      {
+        "text": "all IPv6 enabled devices on the local link\u200b",
+        "is_correct": false
+      },
+      {
+        "text": "all IPv6 DHCP servers\u200b",
+        "is_correct": false
+      },
+      {
+        "text": "all IPv6 enabled devices across the network\u200b",
+        "is_correct": false
+      },
+      {
+        "text": "all IPv6 configured routers on the local link\u200b",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 12.7.2  \nFF02::2 identifies all IPv6 routers that exist on the link or network. FF02::1 is the target for all IPv6 enabled devices on the link or network.\u200b"
+  },
+  {
+    "id": 79,
+    "text": "What are the three parts of an IPv6 global unicast address? (Choose three.)",
+    "images": [],
+    "options": [
+      {
+        "text": "subnet ID",
+        "is_correct": true
+      },
+      {
+        "text": "subnet mask",
+        "is_correct": false
+      },
+      {
+        "text": "broadcast address",
+        "is_correct": false
+      },
+      {
+        "text": "global routing prefix",
+        "is_correct": true
+      },
+      {
+        "text": "interface ID",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 12.3.5  \nThe general format for IPv6 global unicast addresses includes a global routing prefix, a subnet ID, and an interface ID. The global routing prefix is the network portion of the address. A typical global routing prefix is /48 assigned by the Internet provider. The subnet ID portion can be used by an organization to create multiple subnetwork numbers. The interface ID is similar to the host portion of an IPv4 address."
+  },
+  {
+    "id": 80,
+    "text": "A network administrator is designing the layout of a new wireless network. Which three areas of concern should be accounted for when building a wireless network? (Choose three.)",
+    "images": [],
+    "options": [
+      {
+        "text": "extensive cabling",
+        "is_correct": false
+      },
+      {
+        "text": "mobility options",
+        "is_correct": false
+      },
+      {
+        "text": "packet collision",
+        "is_correct": false
+      },
+      {
+        "text": "interference",
+        "is_correct": true
+      },
+      {
+        "text": "security",
+        "is_correct": true
+      },
+      {
+        "text": "coverage area",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 4.6.1  \nThe three areas of concern for wireless networks focus on the size of the coverage area, any nearby interference, and providing network security. Extensive cabling is not a concern for wireless networks, as a wireless network will require minimal cabling for providing wireless access to hosts. Mobility options are not a component of the areas of concern for wireless networks."
+  },
+  {
+    "id": 81,
+    "text": "A new network administrator has been asked to enter a banner message on a Cisco device. What is the fastest way a network administrator could test whether the banner is properly configured?",
+    "images": [],
+    "options": [
+      {
+        "text": "Enter CTRL-Z at the privileged mode prompt.",
+        "is_correct": false
+      },
+      {
+        "text": "Exit global configuration mode.",
+        "is_correct": false
+      },
+      {
+        "text": "Power cycle the device.",
+        "is_correct": false
+      },
+      {
+        "text": "Reboot the device.",
+        "is_correct": false
+      },
+      {
+        "text": "Exit privileged EXEC mode and press Enter .",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 2.4.5\n\nWhile at the privileged mode prompt such as Router#, type\u00a0**exit,press Enter,**\u00a0and the banner message appears. Power cycling a network device that has had the\u00a0**banner motd**\u00a0command issued will also display the banner message, but this is not a quick way to test the configuration."
+  },
+  {
+    "id": 82,
+    "text": "What method is used to manage contention-based access on a wireless network?",
+    "images": [],
+    "options": [
+      {
+        "text": "token passing",
+        "is_correct": false
+      },
+      {
+        "text": "CSMA/CA",
+        "is_correct": true
+      },
+      {
+        "text": "priority ordering",
+        "is_correct": false
+      },
+      {
+        "text": "CSMA/CD",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 6.2.8\n\nCarrier sense multiple access with collision avoidance (CSMA/CA) is used with wireless networking technology to mediate media contention. Carrier sense multiple access with collision detection (CSMA/CD) is used with wired Ethernet technology to mediate media contention. Priority ordering and token passing are not used (or not a method) for media access control."
+  },
+  {
+    "id": 83,
+    "text": "What is a function of the data link layer?",
+    "images": [],
+    "options": [
+      {
+        "text": "provides the formatting of data",
+        "is_correct": false
+      },
+      {
+        "text": "provides end-to-end delivery of data between hosts",
+        "is_correct": false
+      },
+      {
+        "text": "provides delivery of data between two applications",
+        "is_correct": false
+      },
+      {
+        "text": "provides for the exchange of frames over a common local media",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 6.1.1\n\nThe\u00a0**data link layer (Layer 2)**\u00a0is specifically responsible for the\u00a0**exchange of frames**\u00a0between network interface cards (NICs) over a\u00a0**common local media**. It performs this by accepting Layer 3 packets (such as IPv4 or IPv6) and encapsulating them into Layer 2 frames, which include the necessary control information for the local segment. While higher layers focus on end-to-end delivery between remote hosts or formatting data for applications, the data link layer manages how data is placed on and received from the physical medium, ensuring communication between nodes on the\u00a0**same network**."
+  },
+  {
+    "id": 84,
+    "text": "What is the purpose of the TCP sliding window?",
+    "images": [],
+    "options": [
+      {
+        "text": "to ensure that segments arrive in order at the destination",
+        "is_correct": false
+      },
+      {
+        "text": "to end communication when data transmission is complete",
+        "is_correct": false
+      },
+      {
+        "text": "to inform a source to retransmit data from a specific point forward",
+        "is_correct": false
+      },
+      {
+        "text": "to request that a source decrease the rate at which it transmits data",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 14.6.5  \nThe TCP sliding window allows a destination device to inform a source to slow down the rate of transmission. To do this, the destination device reduces the value contained in the window field of the segment. It is acknowledgment numbers that are used to specify retransmission from a specific point forward. It is sequence numbers that are used to ensure segments arrive in order. Finally, it is a FIN control bit that is used to end a communication session."
+  },
+  {
+    "id": 85,
+    "text": "What characteristic describes spyware?",
+    "images": [],
+    "options": [
+      {
+        "text": "a network device that filters access and traffic coming into a network",
+        "is_correct": false
+      },
+      {
+        "text": "software that is installed on a user device and collects information about the user",
+        "is_correct": true
+      },
+      {
+        "text": "an attack that slows or crashes a device or network service",
+        "is_correct": false
+      },
+      {
+        "text": "the use of stolen credentials to access private data",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 1.8.1\n\n**Spyware**\u00a0is a specific type of malicious software (malware) that is\u00a0**installed on an end device**\u2014such as a computer or smartphone\u2014often without the user\u2019s knowledge. Its primary characteristic is that it\u00a0**secretly collects information**\u00a0about the user, which can include browsing habits, personal data, or sensitive credentials. Unlike other attacks that might aim to crash a system or delete data, spyware focuses on stealthily monitoring activity for the purpose of information theft. It is categorized as a common external security threat that requires host-level protection, such as antispyware applications, to mitigate."
+  },
+  {
+    "id": 86,
+    "text": "Which switching method drops frames that fail the FCS check?",
+    "images": [],
+    "options": [
+      {
+        "text": "store-and-forward switching",
+        "is_correct": true
+      },
+      {
+        "text": "borderless switching",
+        "is_correct": false
+      },
+      {
+        "text": "ingress port buffering",
+        "is_correct": false
+      },
+      {
+        "text": "cut-through switching",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 7.4.1\n\nThe FCS check is used with store-and-forward switching to drop any frame with a FCS that does not match the FCS calculation that is made by a switch. Cut-through switching does not perform any error checking. Borderless switching is a network architecture, not a switching method. Ingress port buffering is used with store-and-forward switching to support different Ethernet speeds, but it is not a switching method"
+  },
+  {
+    "id": 87,
+    "text": "Which range of link-local addresses can be assigned to an IPv6-enabled interface?",
+    "images": [],
+    "options": [
+      {
+        "text": "FEC0::/10",
+        "is_correct": false
+      },
+      {
+        "text": "FDEE::/7",
+        "is_correct": false
+      },
+      {
+        "text": "FE80::/10",
+        "is_correct": true
+      },
+      {
+        "text": "FF00::/8",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 12.3.7  \nLink-local addresses are in the range of FE80::/10 to FEBF::/10. The original IPv6 specification defined site-local addresses and used the prefix range FEC0::/10, but these addresses were deprecated by the IETF in favor of unique local addresses. FDEE::/7 is a unique local address because it is in the range of FC00::/7 to FDFF::/7. IPv6 multicast addresses have the prefix FF00::/8."
+  },
+  {
+    "id": 88,
+    "text": "What service is provided by FTP?",
+    "images": [],
+    "options": [
+      {
+        "text": "A basic set of rules for exchanging text, graphic images, sound, video, and other multimedia files on the web.",
+        "is_correct": false
+      },
+      {
+        "text": "An application that allows real-time chatting among remote users.",
+        "is_correct": false
+      },
+      {
+        "text": "Allows for data transfers between a client and a file server.",
+        "is_correct": true
+      },
+      {
+        "text": "Uses encryption to secure the exchange of text, graphic images, sound, and video on the web.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 15.5.1\n\nThe\u00a0**File Transfer Protocol (FTP)**\u00a0is an application layer protocol specifically designed to allow for\u00a0**data transfers**\u00a0between a client and a server. It sets the rules that enable a user on one host to access,\u00a0**upload (push)**, and\u00a0**download (pull)**\u00a0files to and from another host over a network. FTP is a reliable and connection-oriented protocol that utilizes\u00a0**TCP**\u00a0services, establishing a control connection on\u00a0**port 21**\u00a0and a separate data connection on\u00a0**port 20**\u00a0for the actual transfer."
+  },
+  {
+    "id": 89,
+    "text": "A user is attempting to access http://www.cisco.com/ without success. Which two configuration values must be set on the host to allow this access? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "DNS server",
+        "is_correct": true
+      },
+      {
+        "text": "source port number",
+        "is_correct": false
+      },
+      {
+        "text": "HTTP server",
+        "is_correct": false
+      },
+      {
+        "text": "source MAC address",
+        "is_correct": false
+      },
+      {
+        "text": "default gateway",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 11.1.2\n\nTo access a website like http://www.cisco.com/, two critical configuration values are required beyond a basic IP address and subnet mask. First, a\u00a0**DNS server**\u00a0address is necessary to resolve the human-readable domain name into a numeric IP address that the network layer can use for routing. Second, because the website resides on a remote network (the internet), a\u00a0**default gateway**\u00a0must be configured to allow the host to forward packets outside of its local network segment. Without these, the host can neither find the server\u2019s IP address nor reach any destination beyond its own local LAN."
+  },
+  {
+    "id": 90,
+    "text": "Which two statements accurately describe an advantage or a disadvantage when deploying NAT for IPv4 in a network? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "NAT adds authentication capability to IPv4.",
+        "is_correct": false
+      },
+      {
+        "text": "NAT introduces problems for some applications that require end-to-end connectivity.",
+        "is_correct": true
+      },
+      {
+        "text": "NAT will impact negatively on switch performance.",
+        "is_correct": false
+      },
+      {
+        "text": "NAT provides a solution to slow down the IPv4 address depletion.",
+        "is_correct": true
+      },
+      {
+        "text": "NAT improves packet handling.",
+        "is_correct": false
+      },
+      {
+        "text": "NAT causes routing tables to include more information.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 12.1.1  \nNetwork Address Translation (NAT) is a technology that is implemented within IPv4 networks. One application of NAT is to use private IP addresses inside a network and use NAT to share a few public IP addresses for many internal hosts. In this way it provides a solution to slow down the IPv4 address depletion. However, since NAT hides the actual IP addresses that are used by end devices, it may cause problems for some applications that require end-to-end connectivity."
+  },
+  {
+    "id": 91,
+    "text": "What would be the interface ID of an IPv6 enabled interface with a MAC address of 1C-6F-65-C2-BD-F8 when the interface ID is generated by using the EUI-64 process?",
+    "images": [],
+    "options": [
+      {
+        "text": "0C6F:65FF:FEC2:BDF8",
+        "is_correct": false
+      },
+      {
+        "text": "1E6F:65FF:FEC2:BDF8",
+        "is_correct": true
+      },
+      {
+        "text": "C16F:65FF:FEC2:BDF8",
+        "is_correct": false
+      },
+      {
+        "text": "106F:65FF:FEC2:BDF8",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 12.5.6  \nTo derive the EUI-64 interface ID by using the MAC address 1C-6F-65-C2-BD-F8, three steps are taken.\n\n- Change the seventh bit of the MAC address from a binary 0 to a binary 1 which changes the hex C, into a hex E.\n- Insert hex digits FFFE into the middle of the address.\n- Rewrite the address in IPv6 format.\n\nThe three steps, when complete, give the interface ID of\u00a0**1E6F:65FF:FEC2:BDF8**."
+  },
+  {
+    "id": 92,
+    "text": "Refer to the exhibit. PC1 issues an ARP request because it needs to send a packet to PC2. In this scenario, what will happen next?",
+    "images": [
+      "i209824v1n1_209824.jpg"
+    ],
+    "options": [
+      {
+        "text": "SW1 will send an ARP reply with the SW1 Fa0/1 MAC address.\u200b",
+        "is_correct": false
+      },
+      {
+        "text": "SW1 will send an ARP reply with the PC2 MAC address.\u200b",
+        "is_correct": false
+      },
+      {
+        "text": "PC2 will send an ARP reply with the PC2 MAC address.",
+        "is_correct": true
+      },
+      {
+        "text": "RT1 will send an ARP reply with the RT1 Fa0/0 MAC address.\u200b",
+        "is_correct": false
+      },
+      {
+        "text": "RT1 will send an ARP reply with the PC2 MAC address.\u200b",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 9.2.4  \nWhen a network device wants to communicate with another device on the same network, it sends a broadcast ARP request. In this case, the request will contain the IP address of PC2. The destination device (PC2) sends an ARP reply with its MAC address."
+  },
+  {
+    "id": 93,
+    "text": "What service is provided by BOOTP?",
+    "images": [],
+    "options": [
+      {
+        "text": "Uses encryption to secure the exchange of text, graphic images, sound, and video on the web.",
+        "is_correct": false
+      },
+      {
+        "text": "Allows for data transfers between a client and a file server.",
+        "is_correct": false
+      },
+      {
+        "text": "Legacy application that enables a diskless workstation to discover its own IP address and find a BOOTP server on the network.",
+        "is_correct": true
+      },
+      {
+        "text": "A basic set of rules for exchanging text, graphic images, sound, video, and other multimedia files on the web.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 3.3.4\n\n**BOOTP (Bootstrap Protocol)**\u00a0is a precursor to DHCP that allows diskless workstations to automatically discover their own\u00a0**IP address**, locate a\u00a0**BOOTP server**, and identify a file to be loaded into memory for booting the machine."
+  },
+  {
+    "id": 94,
+    "text": "What characteristic describes adware?",
+    "images": [],
+    "options": [
+      {
+        "text": "a network device that filters access and traffic coming into a network",
+        "is_correct": false
+      },
+      {
+        "text": "software that is installed on a user device and collects information about the user",
+        "is_correct": true
+      },
+      {
+        "text": "the use of stolen credentials to access private data",
+        "is_correct": false
+      },
+      {
+        "text": "an attack that slows or crashes a device or network service",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 1.8.1\n\n**Adware**\u00a0and spyware are types of software installed on a user\u2019s device that secretly\u00a0**collect information**\u00a0about the user."
+  },
+  {
+    "id": 95,
+    "text": "When a switch configuration includes a user-defined error threshold on a per-port basis, to which switching method will the switch revert when the error threshold is reached?",
+    "images": [],
+    "options": [
+      {
+        "text": "cut-through",
+        "is_correct": false
+      },
+      {
+        "text": "store-and-forward",
+        "is_correct": true
+      },
+      {
+        "text": "fast-forward",
+        "is_correct": false
+      },
+      {
+        "text": "fragment-free",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 7.4.2\n\nWhen a switch is configured for\u00a0**cut-through switching**, it can be set to monitor error rates on a per-port basis; if a\u00a0**user-defined error threshold**\u00a0is reached, the port automatically reverts to\u00a0**store-and-forward**\u00a0switching to perform error checking on all frames before forwarding. Once the error rate drops below the threshold, it changes back to cut-through switching."
+  },
+  {
+    "id": 96,
+    "text": "Match a statement to the related network model. (Not all options are used.)",
+    "images": [
+      "2022-05-12_101113.jpg"
+    ],
+    "options": [],
+    "explanation": "Topic 15.2.2  \nPeer-to-peer networks do not require the use of a dedicated server, and devices can assume both client and server roles simultaneously on a per request basis. Because they do not require formalized accounts or permissions, they are best used in limited situations. Peer-to-peer applications require a user interface and background service to be running, and can be used in more diverse situations."
+  },
+  {
+    "id": 97,
+    "text": "What are two primary responsibilities of the Ethernet MAC sublayer? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "error detection",
+        "is_correct": false
+      },
+      {
+        "text": "frame delimiting",
+        "is_correct": false
+      },
+      {
+        "text": "accessing the media",
+        "is_correct": true
+      },
+      {
+        "text": "data encapsulation",
+        "is_correct": true
+      },
+      {
+        "text": "logical addressing",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 7.1.3\n\nThe\u00a0**MAC sublayer**\u00a0is primarily responsible for\u00a0**data encapsulation**\u00a0and\u00a0**accessing the media**. Data encapsulation includes framing (frame delimiting), addressing, and error detection, while accessing the media involves controlling the hardware (NIC) responsible for sending and receiving signals on the network medium."
+  },
+  {
+    "id": 98,
+    "text": "Refer to the exhibit. What three facts can be determined from the viewable output of the show ip interface brief command? (Choose three.)",
+    "images": [
+      "i274067v1n1_274067.jpg"
+    ],
+    "options": [
+      {
+        "text": "Two physical interfaces have been configured.",
+        "is_correct": false
+      },
+      {
+        "text": "The switch can be remotely managed.",
+        "is_correct": true
+      },
+      {
+        "text": "One device is attached to a physical interface.",
+        "is_correct": true
+      },
+      {
+        "text": "Passwords have been configured on the switch.",
+        "is_correct": false
+      },
+      {
+        "text": "Two devices are attached to the switch.",
+        "is_correct": false
+      },
+      {
+        "text": "The default SVI has been configured.",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 17.5.7  \nVlan1 is the default SVI. Because an SVI has been configured, the switch can be configured and managed remotely. FastEthernet0/0 is showing up and up, so a device is connected."
+  },
+  {
+    "id": 99,
+    "text": "Match each type of frame field to its function. (Not all options are used.)",
+    "images": [
+      "11.jpg"
+    ],
+    "options": [],
+    "explanation": "Topic 6.3.2"
+  },
+  {
+    "id": 100,
+    "text": "What is the subnet ID associated with the IPv6 address 2001:DA48:FC5:A4:3D1B::1/64?",
+    "images": [],
+    "options": [
+      {
+        "text": "2001:DA48::/64\u200b",
+        "is_correct": false
+      },
+      {
+        "text": "2001:DA48:FC5::A4:/64\u200b",
+        "is_correct": false
+      },
+      {
+        "text": "2001:DA48:FC5:A4::/64\u200b",
+        "is_correct": true
+      },
+      {
+        "text": "2001::/64",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 12.3.6\n\nThe /64 represents the network and subnet IPv6 fields. The fourth field of hexadecimal digits is referred to as the subnet ID. The subnet ID for this address is 2001:DA48:FC5:A4::0/64."
+  },
+  {
+    "id": 101,
+    "text": "Match the firewall function to the type of threat protection it provides to the network. (Not all options are used.)",
+    "images": [
+      "18.jpg"
+    ],
+    "options": [],
+    "explanation": "Topic 16.3.6  \nFirewall products come packaged in various forms. These products use different techniques for determining what will be permitted or denied access to a network. They include the following:\n\n+ Packet filtering \u2013 Prevents or allows access based on IP or MAC addresses  \n+ Application filtering \u2013 Prevents or allows access by specific application types based on port numbers  \n+ URL filtering \u2013 Prevents or allows access to websites based on specific URLs or keywords  \n+ Stateful packet inspection (SPI) \u2013 Incoming packets must be legitimate responses to requests from internal hosts. Unsolicited packets are blocked unless permitted specifically. SPI can also include the capability to recognize and filter out specific types of attacks, such as denial of service (DoS)"
+  },
+  {
+    "id": 102,
+    "text": "Users are reporting longer delays in authentication and in accessing network resources during certain time periods of the week. What kind of information should network engineers check to find out if this situation is part of a normal network behavior?",
+    "images": [],
+    "options": [
+      {
+        "text": "syslog records and messages",
+        "is_correct": false
+      },
+      {
+        "text": "the network performance baseline",
+        "is_correct": true
+      },
+      {
+        "text": "debug output and packet captures",
+        "is_correct": false
+      },
+      {
+        "text": "network configuration files",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 17.4.5\n\nThe network engineers should first establish that the reported performance of the network is in fact abnormal. This is done by referring to the documented network performance baseline.Once it has been verified that the network is not having a proper performance, then specific troubleshooting processes can be applied."
+  },
+  {
+    "id": 103,
+    "text": "How does the service password-encryption command enhance password security on Cisco routers and switches?",
+    "images": [],
+    "options": [
+      {
+        "text": "It requires encrypted passwords to be used when connecting remotely to a router or switch with Telnet.",
+        "is_correct": false
+      },
+      {
+        "text": "It encrypts passwords that are stored in router or switch configuration files.",
+        "is_correct": true
+      },
+      {
+        "text": "It requires that a user type encrypted passwords to gain console access to a router or switch.",
+        "is_correct": false
+      },
+      {
+        "text": "It encrypts passwords as they are sent across the network.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 2.4.4  \nThe service password-encryption command encrypts plaintext passwords in the configuration file so that they cannot be viewed by unauthorized users."
+  },
+  {
+    "id": 104,
+    "text": "Which two statements are correct in a comparison of IPv4 and IPv6 packet headers? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "The Source Address field name from IPv4 is kept in IPv6.",
+        "is_correct": true
+      },
+      {
+        "text": "The Version field from IPv4 is not kept in IPv6.",
+        "is_correct": false
+      },
+      {
+        "text": "The Destination Address field is new in IPv6.",
+        "is_correct": false
+      },
+      {
+        "text": "The Header Checksum field name from IPv4 is kept in IPv6.",
+        "is_correct": false
+      },
+      {
+        "text": "The Time-to-Live field from IPv4 has been replaced by the Hop Limit field in IPv6.",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 8.3.3  \nThe IPv6 packet header fields are as follows: Version, Traffic Class, Flow Label, Payload Length, Next Header, Hop Limit, Source Address, and Destination Address. The IPv4 packet header fields include the following: Version, Differentiated Services, Time-to-Live, Protocol, Source IP Address, and Destination IP Address. Both versions have a 4-bit Version field. Both versions have a Source (IP) Address field. IPv4 addresses are 32 bits; IPv6 addresses are 128 bits. The Time-to-Live or TTL field in IPv4 is now called Hop Limit in IPv6, but this field serves the same purpose in both versions. The value in this 8-bit field decrements each time a packet passes through any router. When this value is 0, the packet is discarded and is not forwarded to any other router."
+  },
+  {
+    "id": 105,
+    "text": "A network administrator wants to have the same network mask for all networks at a particular small site. The site has the following networks and number of devices:  \nIP phones \u2013 22 addresses  \nPCs \u2013 20 addresses needed  \nPrinters \u2013 2 addresses needed  \nScanners \u2013 2 addresses needed",
+    "images": [],
+    "options": [
+      {
+        "text": "255.255.255.192",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.252",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.240",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.248",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.0",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.224",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 11.7.2\n\nIf the same mask is to be used, then the network with the most hosts must be examined for the number of hosts, which in this case is 22 hosts. Thus, 5 host bits are needed. The /27 or 255.255.255.224 subnet mask would be appropriate to use for these networks."
+  },
+  {
+    "id": 106,
+    "text": "What characteristic describes identity theft?",
+    "images": [],
+    "options": [
+      {
+        "text": "the use of stolen credentials to access private data",
+        "is_correct": true
+      },
+      {
+        "text": "software on a router that filters traffic based on IP addresses or applications",
+        "is_correct": false
+      },
+      {
+        "text": "software that identifies fast-spreading threats",
+        "is_correct": false
+      },
+      {
+        "text": "a tunneling protocol that provides remote users with secure access into the network of an organization",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 1.8.1\n\n**Identity theft**\u00a0is a specific type of information theft where a threat actor\u00a0**steals login credentials**\u00a0or personal information to access\u00a0**private data**. Once accessed, this information is often used to take over a person\u2019s identity to make unauthorized purchases or obtain legal documents."
+  },
+  {
+    "id": 107,
+    "text": "A network administrator is adding a new LAN to a branch office. The new LAN must support 200 connected devices. What is the smallest network mask that the network administrator can use for the new network?",
+    "images": [],
+    "options": [
+      {
+        "text": "255.255.255.240",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.0",
+        "is_correct": true
+      },
+      {
+        "text": "255.255.255.248",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.224",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 11.7.2\n\nTo support\u00a0**200 connected devices**, the network administrator must choose a mask that provides at least 200 usable host addresses based on the formula 2_n_\u22122. A mask with 7 host bits (27\u22122=126) is insufficient, so\u00a0**8 host bits**\u00a0are required (28\u22122=254). A 32-bit IPv4 address with 8 host bits leaves 24 bits for the network portion (/24), which corresponds to the subnet mask\u00a0**255.255.255.0**."
+  },
+  {
+    "id": 108,
+    "text": "What are three commonly followed standards for constructing and installing cabling? (Choose three.)",
+    "images": [],
+    "options": [
+      {
+        "text": "cost per meter (foot)",
+        "is_correct": false
+      },
+      {
+        "text": "cable lengths",
+        "is_correct": true
+      },
+      {
+        "text": "connector color",
+        "is_correct": false
+      },
+      {
+        "text": "pinouts",
+        "is_correct": true
+      },
+      {
+        "text": "connector types",
+        "is_correct": true
+      },
+      {
+        "text": "tensile strength of plastic insulator",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 4.4.2\n\nAccording to the\u00a0**TIA/EIA-568**\u00a0standard, which governs commercial cabling for LAN environments, several physical elements are defined to ensure consistency and performance. These include\u00a0**cable lengths**, the specific\u00a0**connector types**\u00a0used (such as RJ-45), and the wire color-coded pin assignments, commonly referred to as\u00a0**pinouts**."
+  },
+  {
+    "id": 109,
+    "text": "Refer to the exhibit. What is wrong with the displayed termination?",
+    "images": [
+      "i274300v1n1_209630-300x221-1.png"
+    ],
+    "options": [
+      {
+        "text": "The woven copper braid should not have been removed.",
+        "is_correct": false
+      },
+      {
+        "text": "The wrong type of connector is being used.",
+        "is_correct": false
+      },
+      {
+        "text": "The untwisted length of each wire is too long.",
+        "is_correct": true
+      },
+      {
+        "text": "The wires are too thick for the connector that is used.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 4.4.2  \nWhen a cable to an RJ-45 connector is terminated, it is important to ensure that the untwisted wires are not too long and that the flexible plastic sheath surrounding the wires is crimped down and not the bare wires. None of the colored wires should be visible from the bottom of the jack."
+  },
+  {
+    "id": 110,
+    "text": "Match the characteristic to the category. (Not all options are used.)",
+    "images": [
+      "38.jpg"
+    ],
+    "options": [],
+    "explanation": "Topic 9.1.1"
+  },
+  {
+    "id": 111,
+    "text": "A client packet is received by a server. The packet has a destination port number of 143. What service is the client requesting?",
+    "images": [],
+    "options": [
+      {
+        "text": "IMAP",
+        "is_correct": true
+      },
+      {
+        "text": "FTP",
+        "is_correct": false
+      },
+      {
+        "text": "SSH",
+        "is_correct": false
+      },
+      {
+        "text": "Telnet",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 14.4.3\n\nDestination port\u00a0**143**\u00a0is the well-known port for\u00a0**IMAP (Internet Message Access Protocol)**, which enables clients to access and maintain email stored on a mail server."
+  },
+  {
+    "id": 112,
+    "text": "What are two characteristics shared by TCP and UDP? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "default window size",
+        "is_correct": false
+      },
+      {
+        "text": "connectionless communication",
+        "is_correct": false
+      },
+      {
+        "text": "port numbering",
+        "is_correct": true
+      },
+      {
+        "text": "3-way handshake",
+        "is_correct": false
+      },
+      {
+        "text": "ability to to carry digitized voice",
+        "is_correct": false
+      },
+      {
+        "text": "use of checksum",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 14.1.2  \nBoth TCP and UDP use source and destination port numbers to distinguish different data streams and to forward the right data segments to the right applications. Error checking the header and data is done by both protocols by using a checksum calculation to determine the integrity of the data that is received. TCP is connection-oriented and uses a 3-way handshake to establish an initial connection. TCP also uses window to regulate the amount of traffic sent before receiving an acknowledgment. UDP is connectionless and is the best protocol for carry digitized VoIP signals."
+  },
+  {
+    "id": 113,
+    "text": "Refer to the exhibit. Which two network addresses can be assigned to the network containing 10 hosts? Your answers should waste the fewest addresses, not reuse addresses that are already assigned, and stay within the 10.18.10.0/24 range of addresses. (Choose two.)",
+    "images": [
+      "i274518v1n1_247518.png"
+    ],
+    "options": [
+      {
+        "text": "10.18.10.200/28",
+        "is_correct": false
+      },
+      {
+        "text": "10.18.10.208/28",
+        "is_correct": true
+      },
+      {
+        "text": "10.18.10.240/27",
+        "is_correct": false
+      },
+      {
+        "text": "10.18.10.200/27",
+        "is_correct": false
+      },
+      {
+        "text": "10.18.10.224/27",
+        "is_correct": false
+      },
+      {
+        "text": "10.18.10.224/28",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 11.7.2  \nAddresses 10.18.10.0 through 10.18.10.63 are taken for the leftmost network. Addresses 192 through 199 are used by the center network. Because 4 host bits are needed to accommodate 10 hosts, a /28 mask is needed. 10.18.10.200/28 is not a valid network number. Two subnets that can be used are 10.18.10.208/28 and 10.18.10.224/28."
+  },
+  {
+    "id": 114,
+    "text": "A client packet is received by a server. The packet has a destination port number of 21. What service is the client requesting?",
+    "images": [],
+    "options": [
+      {
+        "text": "FTP",
+        "is_correct": true
+      },
+      {
+        "text": "LDAP",
+        "is_correct": false
+      },
+      {
+        "text": "SLP",
+        "is_correct": false
+      },
+      {
+        "text": "SNMP",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 14.4.3\n\nDestination port\u00a0**21**\u00a0is the well-known port used by\u00a0**FTP (File Transfer Protocol)**\u00a0for its control connection. This connection is established by the client to send commands to the server and receive replies, which is essential for managing the file transfer process."
+  },
+  {
+    "id": 115,
+    "text": "What attribute of a NIC would place it at the data link layer of the OSI model?",
+    "images": [],
+    "options": [
+      {
+        "text": "attached Ethernet cable",
+        "is_correct": false
+      },
+      {
+        "text": "IP address",
+        "is_correct": false
+      },
+      {
+        "text": "MAC address",
+        "is_correct": true
+      },
+      {
+        "text": "RJ-45 port",
+        "is_correct": false
+      },
+      {
+        "text": "TCP/IP protocol stack",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 7.2.2\n\nThe data link layer describes media access and physical addressing. The encoding of a MAC address on a\u00a0NIC\u00a0places it at that layer. Ports and cables are placed at the physical layer of the\u00a0OSI\u00a0model. IP addresses are placed at the network layer. The TCP/IP protocol stack describes a different model."
+  },
+  {
+    "id": 116,
+    "text": "A network administrator is adding a new LAN to a branch office. The new LAN must support 10 connected devices. What is the smallest network mask that the network administrator can use for the new network?",
+    "images": [],
+    "options": [
+      {
+        "text": "255.255.255.192",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.248",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.224",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.240",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 11.5.2\n\nTo support\u00a0**10 connected devices**, you must calculate the number of host bits required using the formula 2n\u22122. A mask with 3 host bits (23\u22122=6) is insufficient, so\u00a0**4 host bits**\u00a0are needed, providing\u00a0**14 usable host addresses**\u00a0(24\u22122=14). A 32-bit IPv4 address with 4 host bits leaves 28 bits for the network portion (**/28**), which corresponds to the subnet mask\u00a0**255.255.255.240**."
+  },
+  {
+    "id": 117,
+    "text": "What technique is used with UTP cable to help protect against signal interference from crosstalk?",
+    "images": [],
+    "options": [
+      {
+        "text": "wrapping a foil shield around the wire pairs",
+        "is_correct": false
+      },
+      {
+        "text": "twisting the wires together into pairs",
+        "is_correct": true
+      },
+      {
+        "text": "terminating the cable with special grounded connectors",
+        "is_correct": false
+      },
+      {
+        "text": "encasing the cables within a flexible plastic sheath",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 4.4.1  \nTo help prevent the effects of crosstalk, UTP cable wires are twisted together into pairs. Twisting the wires together causes the magnetic fields of each wire to cancel each other out."
+  },
+  {
+    "id": 118,
+    "text": "Refer to the exhibit. The network administrator has assigned the LAN of LBMISS an address range of 192.168.10.0. This address range has been subnetted using a /29 prefix. In order to accommodate a new building, the technician has decided to use the fifth subnet for configuring the new network (subnet zero is the first subnet). By company policies, the router interface is always assigned the first usable host address and the workgroup server is given the last usable host address. Which configuration should be entered into the properties of the workgroup server to allow connectivity to the Internet?",
+    "images": [
+      "i209840v1n3_209840.jpg"
+    ],
+    "options": [
+      {
+        "text": "IP address: 192.168.10.65 subnet mask: 255.255.255.240, default gateway: 192.168.10.76",
+        "is_correct": false
+      },
+      {
+        "text": "IP address: 192.168.10.38 subnet mask: 255.255.255.240, default gateway: 192.168.10.33",
+        "is_correct": false
+      },
+      {
+        "text": "IP address: 192.168.10.38 subnet mask: 255.255.255.248, default gateway: 192.168.10.33",
+        "is_correct": true
+      },
+      {
+        "text": "IP address: 192.168.10.41 subnet mask: 255.255.255.248, default gateway: 192.168.10.46",
+        "is_correct": false
+      },
+      {
+        "text": "IP address: 192.168.10.254 subnet mask: 255.255.255.0, default gateway: 192.168.10.1",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 11.5.2  \nUsing a /29 prefix to subnet 192.168.10.0 results in subnets that increment by 8:  \n192.168.10.0 (1)  \n192.168.10.8 (2)  \n192.168.10.16 (3)  \n192.168.10.24 (4)  \n192.168.10.32 (5)"
+  },
+  {
+    "id": 119,
+    "text": "Refer to the exhibit. The switches are in their default configuration. Host A needs to communicate with host D, but host A does not have the MAC address for its default gateway. Which network hosts will receive the ARP request sent by host A?",
+    "images": [
+      "i275353v1n1_275353.jpg"
+    ],
+    "options": [
+      {
+        "text": "only host D",
+        "is_correct": false
+      },
+      {
+        "text": "only router R1",
+        "is_correct": false
+      },
+      {
+        "text": "only hosts A, B, and C",
+        "is_correct": false
+      },
+      {
+        "text": "only hosts A, B, C, and D",
+        "is_correct": false
+      },
+      {
+        "text": "only hosts B and C",
+        "is_correct": false
+      },
+      {
+        "text": "only hosts B, C, and router R1",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 11.4.1  \nSince host A does not have the MAC address of the default gateway in its ARP table, host A sends an ARP broadcast. The ARP broadcast would be sent to every device on the local network. Hosts B, C, and router R1 would receive the broadcast. Router R1 would not forward the message."
+  },
+  {
+    "id": 120,
+    "text": "Match a statement to the related network model. (Not all options are used.)",
+    "images": [
+      "2022-05-12_101113.jpg"
+    ],
+    "options": [],
+    "explanation": "Topic 5.2  \nPeer-to-peer networks do not require the use of a dedicated server, and devices can assume both client and server roles simultaneously on a per request basis. Because they do not require formalized accounts or permissions, they are best used in limited situations. Peer-to-peer applications require a user interface and background service to be running, and can be used in more diverse situations."
+  },
+  {
+    "id": 121,
+    "text": "Refer to the exhibit. A network engineer has been given the network address of 192.168.99.0 and a subnet mask of 255.255.255.192 to subnet across the four networks shown. How many total host addresses are unused across all four subnets?",
+    "images": [
+      "i304957v1n1_209418-1591171569.7915.png"
+    ],
+    "options": [
+      {
+        "text": "88",
+        "is_correct": false
+      },
+      {
+        "text": "200",
+        "is_correct": true
+      },
+      {
+        "text": "72",
+        "is_correct": false
+      },
+      {
+        "text": "224",
+        "is_correct": false
+      },
+      {
+        "text": "158",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 11.5.2\n\n**Usable hosts per subnet**: A subnet mask of\u00a0**255.255.255.192 (/26)**\u00a0leaves 6 host bits (32\u221226=6). Using the formula 2n\u22122, each subnet provides\u00a0**62 usable host addresses**\u00a0(26\u22122=62).\n\n**Used addresses**: Across the four subnets, the total used addresses are\u00a0**48**\u00a0(30 for Network A, 14 for Network D, and\u00a0**2 each**\u00a0for the router-to-router links in Networks B and C).\n\n**Total unused**: With four subnets, there are\u00a0**248**\u00a0total usable addresses (62\u00d74=248). Subtracting the\u00a0**48**\u00a0used addresses results in\u00a0**200 unused host addresses**\u00a0(248\u221248=200)."
+  },
+  {
+    "id": 122,
+    "text": "Which connector is used with twisted-pair cabling in an Ethernet LAN?",
+    "images": [
+      "i192179v1n1_LC-connector.png",
+      "i192179v1n1_SC-connector.png",
+      "i192179v1n1_BNC.png",
+      "i192179v1n1_RJ-11-2.png",
+      "i192179v1n1_RJ-45.png"
+    ],
+    "options": [],
+    "explanation": "Topic 4.4.2"
+  },
+  {
+    "id": 123,
+    "text": "A client packet is received by a server. The packet has a destination port number of 22. What service is the client requesting?",
+    "images": [],
+    "options": [
+      {
+        "text": "SSH",
+        "is_correct": true
+      },
+      {
+        "text": "SMB/CIFS",
+        "is_correct": false
+      },
+      {
+        "text": "HTTPS",
+        "is_correct": false
+      },
+      {
+        "text": "SLP",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 14.4.3\n\nDestination port\u00a0**22**\u00a0is the well-known port number reserved for\u00a0**SSH (Secure Shell)**, which provides a\u00a0**secure remote access**\u00a0connection to network devices and servers. It is considered a secure, encrypted alternative to\u00a0**Telnet**, which uses port 23."
+  },
+  {
+    "id": 124,
+    "text": "What characteristic describes an IPS?",
+    "images": [],
+    "options": [
+      {
+        "text": "a tunneling protocol that provides remote users with secure access into the network of an organization",
+        "is_correct": false
+      },
+      {
+        "text": "a network device that filters access and traffic coming into a network",
+        "is_correct": false
+      },
+      {
+        "text": "software that identifies fast-spreading threats",
+        "is_correct": true
+      },
+      {
+        "text": "software on a router that filters traffic based on IP addresses or applications",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 1.8.2  \nIPS \u2013 An intrusion prevention system (IPS) monitors incoming and outgoing traffic looking for malware, network attack signatures, and more. If it recognizes a threat, it can immediately stop it."
+  },
+  {
+    "id": 125,
+    "text": "What service is provided by DHCP?",
+    "images": [],
+    "options": [
+      {
+        "text": "An application that allows real-time chatting among remote users.",
+        "is_correct": false
+      },
+      {
+        "text": "Allows remote access to network devices and servers.",
+        "is_correct": false
+      },
+      {
+        "text": "Dynamically assigns IP addresses to end and intermediary devices.",
+        "is_correct": true
+      },
+      {
+        "text": "Uses encryption to provide secure remote access to network devices and servers.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 15.4.6\n\n**DHCP (Dynamic Host Configuration Protocol)**\u00a0automates the assignment of\u00a0**IPv4 addresses**, subnet masks, default gateways, and other parameters. It allows these addresses to be leased for a period of time and\u00a0**reused**\u00a0when no longer needed, which is more efficient than manual static addressing."
+  },
+  {
+    "id": 126,
+    "text": "Match the header field with the appropriate layer of the OSI model. (Not all options are used.)",
+    "images": [
+      "2020-03-26_173114.png"
+    ],
+    "options": [],
+    "explanation": "Topic 3.6.3"
+  },
+  {
+    "id": 127,
+    "text": "Refer to the exhibit. The switches have a default configuration. Host A needs to communicate with host D, but host A does not have the MAC address for the default gateway. Which network devices will receive the ARP request sent by host A?",
+    "images": [
+      "i360201v3n1_275353-1608482322.6606.png"
+    ],
+    "options": [
+      {
+        "text": "only host D",
+        "is_correct": false
+      },
+      {
+        "text": "only hosts A, B, C, and D",
+        "is_correct": false
+      },
+      {
+        "text": "only hosts B and C",
+        "is_correct": false
+      },
+      {
+        "text": "only hosts B, C, and router R1",
+        "is_correct": true
+      },
+      {
+        "text": "only hosts A, B, and C",
+        "is_correct": false
+      },
+      {
+        "text": "only router R1",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 11.4.1  \nBecause host A does not have the MAC address of the default gateway in the ARP table, host A sends an ARP broadcast. The ARP broadcast would be sent to every device on the local network. Hosts B, C, and router R1 would receive the broadcast. Router R1 would not forward the message."
+  },
+  {
+    "id": 128,
+    "text": "Which wireless technology has low-power and low-data rate requirements making it popular in IoT environments?",
+    "images": [],
+    "options": [
+      {
+        "text": "Bluetooth",
+        "is_correct": false
+      },
+      {
+        "text": "Zigbee",
+        "is_correct": true
+      },
+      {
+        "text": "WiMAX",
+        "is_correct": false
+      },
+      {
+        "text": "Wi-Fi",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 4.6.2  \nZigbee is a specification used for low-data rate, low-power communications. It is intended for applications that require short-range, low data-rates and long battery life. Zigbee is typically used for industrial and Internet of Things (IoT) environments such as wireless light switches and medical device data collection."
+  },
+  {
+    "id": 129,
+    "text": "What two ICMPv6 message types must be permitted through IPv6 access control lists to allow resolution of Layer 3 addresses to Layer 2 MAC addresses? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "neighbor solicitations",
+        "is_correct": true
+      },
+      {
+        "text": "echo requests",
+        "is_correct": false
+      },
+      {
+        "text": "neighbor advertisements",
+        "is_correct": true
+      },
+      {
+        "text": "echo replies",
+        "is_correct": false
+      },
+      {
+        "text": "router solicitations",
+        "is_correct": false
+      },
+      {
+        "text": "router advertisements",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 9.3.3\n\nIPv6 performs\u00a0**address resolution**\u00a0(mapping a known Layer 3 IPv6 address to a Layer 2 MAC address) using the\u00a0**Neighbor Discovery (ND)**\u00a0protocol instead of ARP. This process specifically requires\u00a0**Neighbor Solicitation (NS)**\u00a0messages to request the MAC address and\u00a0**Neighbor Advertisement (NA)**\u00a0messages to provide it; therefore, both must be permitted through access control lists for local network communication to function."
+  },
+  {
+    "id": 130,
+    "text": "A client is using SLAAC to obtain an IPv6 address for its interface. After an address has been generated and applied to the interface, what must the client do before it can begin to use this IPv6 address?",
+    "images": [],
+    "options": [
+      {
+        "text": "It must send a DHCPv6 INFORMATION-REQUEST message to request the address of the DNS server.",
+        "is_correct": false
+      },
+      {
+        "text": "It must send a DHCPv6 REQUEST message to the DHCPv6 server to request permission to use this address.",
+        "is_correct": false
+      },
+      {
+        "text": "It must send an ICMPv6 Router Solicitation message to determine what default gateway it should use.",
+        "is_correct": false
+      },
+      {
+        "text": "It must send an ICMPv6 Neighbor Solicitation message to ensure that the address is not already in use on the network.",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 12.5.7\n\nStateless DHCPv6 or stateful DHCPv6 uses a DHCP server, but Stateless Address Autoconfiguration (SLAAC) does not. A SLAAC client can automatically generate an address that is based on information from local routers via Router Advertisement (RA) messages. Once an address has been assigned to an interface via SLAAC, the client must ensure via Duplicate Address Detection (DAD) that the address is not already in use. It does this by sending out an ICMPv6 Neighbor Solicitation message and listening for a response. If a response is received, then it means that another device is already using this address."
+  },
+  {
+    "id": 131,
+    "text": "Two pings were issued from a host on a local network. The first ping was issued to the IP address of the default gateway of the host and it failed. The second ping was issued to the IP address of a host outside the local network and it was successful. What is a possible cause for the failed ping?",
+    "images": [],
+    "options": [
+      {
+        "text": "The default gateway is not operational.",
+        "is_correct": false
+      },
+      {
+        "text": "The default gateway device is configured with the wrong IP address.",
+        "is_correct": false
+      },
+      {
+        "text": "Security rules are applied to the default gateway device, preventing it from processing ping requests.",
+        "is_correct": true
+      },
+      {
+        "text": "The TCP/IP stack on the default gateway is not working properly.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 13.2.3\n\nIf the ping from one host to another host on a remote network is successful, this indicates that the default gateway is operational. In this scenario, if a ping from one host to the default gateway failed, it is possible that some security features are applied to the router interface, preventing it from responding to ping requests."
+  },
+  {
+    "id": 132,
+    "text": "An organization is assigned an IPv6 address block of 2001:db8:0:ca00::/56. How many subnets can be created without using bits in the interface ID space?",
+    "images": [],
+    "options": [
+      {
+        "text": "256",
+        "is_correct": true
+      },
+      {
+        "text": "512",
+        "is_correct": false
+      },
+      {
+        "text": "1024",
+        "is_correct": false
+      },
+      {
+        "text": "4096",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 12.8.1\n\nThe organization is assigned a\u00a0**/56 prefix**. Since a standard IPv6 subnet uses a\u00a0**/64 prefix length**\u00a0to preserve the 64-bit interface ID space, there are\u00a0**8 bits**\u00a0available for subnetting (64\u221256=8). Using the formula 2n, where\u00a0_n_\u00a0is the number of bits, 28\u00a0allows for the creation of\u00a0**256 subnets**."
+  },
+  {
+    "id": 133,
+    "text": "What subnet mask is needed if an IPv4 network has 40 devices that need IP addresses and address space is not to be wasted?",
+    "images": [],
+    "options": [
+      {
+        "text": "255.255.255.0",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.240",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.128",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.192",
+        "is_correct": true
+      },
+      {
+        "text": "255.255.255.224",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 11.5.2  \nIn order to accommodate 40 devices, 6 host bits are needed. With 6 bits, 64 addresses are possible, but one address is for the subnet number and one address is for a broadcast. This leaves 62 addresses that can be assigned to network devices. The mask associated with leaving 6 host bits for addressing is 255.255.255.192."
+  },
+  {
+    "id": 134,
+    "text": "Refer to the exhibit. If host A sends an IP packet to host B, what will the destination address be in the frame when it leaves host A?",
+    "images": [
+      "i274590v1n1_274590.png"
+    ],
+    "options": [
+      {
+        "text": "DD:DD:DD:DD:DD:DD",
+        "is_correct": false
+      },
+      {
+        "text": "172.168.10.99",
+        "is_correct": false
+      },
+      {
+        "text": "CC:CC:CC:CC:CC:CC",
+        "is_correct": false
+      },
+      {
+        "text": "172.168.10.65",
+        "is_correct": false
+      },
+      {
+        "text": "BB:BB:BB:BB:BB:BB",
+        "is_correct": true
+      },
+      {
+        "text": "AA:AA:AA:AA:AA:AA",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 9.1.2  \nWhen a host sends information to a distant network, the Layer 2 frame header will contain a source and destination MAC address. The source address will be the originating host device. The destination address will be the router interface that connects to the same network. In the case of host A sending information to host B, the source address is AA:AA:AA:AA:AA:AA and the destination address is the MAC address assigned to the R2 Ethernet interface, BB:BB:BB:BB:BB:BB."
+  },
+  {
+    "id": 135,
+    "text": "What is a benefit of using cloud computing in networking?",
+    "images": [],
+    "options": [
+      {
+        "text": "Technology is integrated into every-day appliances allowing them to interconnect with other devices, making them more \u2018smart\u2019 or automated.",
+        "is_correct": false
+      },
+      {
+        "text": "Network capabilities are extended without requiring investment in new infrastructure, personnel, or software.",
+        "is_correct": true
+      },
+      {
+        "text": "End users have the freedom to use personal tools to access information and communicate across a business network.",
+        "is_correct": false
+      },
+      {
+        "text": "Home networking uses existing electrical wiring to connect devices to the network wherever there is an electrical outlet, saving the cost of installing data cables.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 1.7.6  \nCloud computing extends IT\u2019s capabilities without requiring investment in new infrastructure, training new personnel, or licensing new software. These services are available on-demand and delivered economically to any device anywhere in the world without compromising security or function. BYOD is about end users having the freedom to use personal tools to access information and communicate across a business or campus network. Smart home technology is integrated into every-day appliances allowing them to interconnect with other devices, making them more \u2018smart\u2019 or automated. Powerline networking is a trend for home networking that uses existing electrical wiring to connect devices to the network wherever there is an electrical outlet, saving the cost of installing data cables."
+  },
+  {
+    "id": 136,
+    "text": "Which two statements are correct about MAC and IP addresses during data transmission if NAT is not involved? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "Destination IP addresses in a packet header remain constant along the entire path to a target host.",
+        "is_correct": true
+      },
+      {
+        "text": "Destination MAC addresses will never change in a frame that goes across seven routers.",
+        "is_correct": false
+      },
+      {
+        "text": "Every time a frame is encapsulated with a new destination MAC address, a new destination IP address is needed.",
+        "is_correct": false
+      },
+      {
+        "text": "Destination and source MAC addresses have local significance and change every time a frame goes from one LAN to another.",
+        "is_correct": true
+      },
+      {
+        "text": "A packet that has crossed four routers has changed the destination IP address four times.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 9.1.2\n\n**IP addresses**\u00a0(Layer 3) represent the original source and final destination of a packet and\u00a0**remain constant**\u00a0throughout the entire path across multiple networks, provided NAT is not involved. In contrast,\u00a0**MAC addresses**\u00a0(Layer 2) have\u00a0**local significance**\u00a0only and are used to deliver a frame from one network interface to another within the\u00a0**same network**. Every time a packet reaches a router, the Layer 2 frame is stripped off and a new frame with\u00a0**updated source and destination MAC addresses**\u00a0is created for the next segment of the journey."
+  },
+  {
+    "id": 137,
+    "text": "What is one main characteristic of the data link layer?",
+    "images": [],
+    "options": [
+      {
+        "text": "It generates the electrical or optical signals that represent the 1 and 0 on the media.",
+        "is_correct": false
+      },
+      {
+        "text": "It converts a stream of data bits into a predefined code.",
+        "is_correct": false
+      },
+      {
+        "text": "It shields the upper layer protocol from being aware of the physical medium to be used in the communication.",
+        "is_correct": true
+      },
+      {
+        "text": "It accepts Layer 3 packets and decides the path by which to forward the packet to a remote network.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 6.1.1\n\nThe\u00a0**data link layer**\u00a0(Layer 2) prepares network data for the physical network and enables upper layers to access the media while remaining\u00a0**completely unaware**\u00a0of the type of physical medium used. Without this layer, higher-level protocols like IP would have to be specifically designed to connect to every possible type of media along a delivery path."
+  },
+  {
+    "id": 138,
+    "text": "What are three characteristics of the CSMA/CD process? (Choose three.)",
+    "images": [],
+    "options": [
+      {
+        "text": "The device with the electronic token is the only one that can transmit after a collision.",
+        "is_correct": false
+      },
+      {
+        "text": "A device listens and waits until the media is not busy before transmitting.",
+        "is_correct": true
+      },
+      {
+        "text": "After detecting a collision, hosts can attempt to resume transmission after a random time delay has expired.",
+        "is_correct": true
+      },
+      {
+        "text": "All of the devices on a segment see data that passes on the network medium.",
+        "is_correct": true
+      },
+      {
+        "text": "A jam signal indicates that the collision has cleared and the media is not busy.",
+        "is_correct": false
+      },
+      {
+        "text": "Devices can be configured with a higher transmission priority.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 6.2.7  \nThe Carrier Sense Multiple Access/Collision Detection (CSMA/CD) process is a contention-based media access control mechanism used on shared media access networks, such as Ethernet. When a device needs to transmit data, it listens and waits until the media is available (quiet), then it will send data. If two devices transmit at the same time, a collision will occur. Both devices will detect the collision on the network. When a device detects a collision, it will stop the data transmission process, wait for a random amount of time, then try again."
+  },
+  {
+    "id": 139,
+    "text": "Which information does the show startup-config command display?",
+    "images": [],
+    "options": [
+      {
+        "text": "the IOS image copied into RAM",
+        "is_correct": false
+      },
+      {
+        "text": "the bootstrap program in the ROM",
+        "is_correct": false
+      },
+      {
+        "text": "the contents of the current running configuration file in the RAM",
+        "is_correct": false
+      },
+      {
+        "text": "the contents of the saved configuration file in the NVRAM",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 2.5.1  \nThe show startup-config command displays the saved configuration located in NVRAM. The show running-config command displays the contents of the currently running configuration file located in RAM.\u200b"
+  },
+  {
+    "id": 140,
+    "text": "Which two commands can be used on a Windows host to display the routing table? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "netstat -s",
+        "is_correct": false
+      },
+      {
+        "text": "route print",
+        "is_correct": true
+      },
+      {
+        "text": "show ip route",
+        "is_correct": false
+      },
+      {
+        "text": "netstat -r",
+        "is_correct": true
+      },
+      {
+        "text": "tracert",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 8.4.4  \nOn a Windows host, the route print or netstat -r commands can be used to display the host routing table. Both commands generate the same output. On a router, the show ip route command is used to display the routing table. The netstat \u2013s command is used to display per-protocol statistics. The tracert command is used to display the path that a packet travels to its destination."
+  },
+  {
+    "id": 141,
+    "text": "What are two functions that are provided by the network layer? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "directing data packets to destination hosts on other networks",
+        "is_correct": true
+      },
+      {
+        "text": "placing data on the network medium",
+        "is_correct": false
+      },
+      {
+        "text": "carrying data between processes that are running on source and destination hosts",
+        "is_correct": false
+      },
+      {
+        "text": "providing dedicated end-to-end connections",
+        "is_correct": false
+      },
+      {
+        "text": "providing end devices with a unique network identifier",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 8.1.1  \nThe network layer is primarily concerned with passing data from a source to a destination on another network. IP addresses supply unique identifiers for the source and destination. The network layer provides connectionless, best-effort delivery. Devices rely on higher layers to supply services to processes."
+  },
+  {
+    "id": 142,
+    "text": "Which two statements describe features of an IPv4 routing table on a router? (Choose two.)\u200b",
+    "images": [],
+    "options": [
+      {
+        "text": "Directly connected interfaces will have two route source codes in the routing table: C and S .",
+        "is_correct": false
+      },
+      {
+        "text": "If there are two or more possible routes to the same destination, the route associated with the higher metric value is included in the routing table.",
+        "is_correct": false
+      },
+      {
+        "text": "The netstat -r command can be used to display the routing table of a router.\u200b",
+        "is_correct": false
+      },
+      {
+        "text": "The routing table lists the MAC addresses of each active interface.",
+        "is_correct": false
+      },
+      {
+        "text": "It stores information about routes derived from the active router interfaces.",
+        "is_correct": true
+      },
+      {
+        "text": "If a default static route is configured in the router, an entry will be included in the routing table with source code S .",
+        "is_correct": true
+      },
+      {
+        "text": "The netstat -r command can be used to display the routing table of a router.\u200b",
+        "is_correct": false
+      },
+      {
+        "text": "The routing table stores information about routes derived from the active router interfaces.",
+        "is_correct": false
+      },
+      {
+        "text": "The routing table lists the MAC addresses of each active interface.",
+        "is_correct": false
+      },
+      {
+        "text": "Directly connected interfaces will have two route source codes in the routing table: C and S .",
+        "is_correct": false
+      },
+      {
+        "text": "If a default static route is configured in the router, an entry will be included in the routing table with source code S",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 8.5.6  \nThe\u00a0**show ip route**\u00a0command is used to display the routing table of the router. In IPv4, directly connected interfaces will have one source code:**C**. The routing table stores information about directly connected routes and remote routes. An entry in the routing table with a source code of\u00a0**S**\u00a0is included if a default static route is configured on the router."
+  },
+  {
+    "id": 143,
+    "text": "What characteristic describes a VPN?",
+    "images": [],
+    "options": [
+      {
+        "text": "software on a router that filters traffic based on IP addresses or applications",
+        "is_correct": false
+      },
+      {
+        "text": "software that identifies fast-spreading threats",
+        "is_correct": false
+      },
+      {
+        "text": "a tunneling protocol that provides remote users with secure access into the network of an organization",
+        "is_correct": true
+      },
+      {
+        "text": "a network device that filters access and traffic coming into a network",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 1.8.2\n\nA\u00a0**VPN**\u00a0(Virtual Private Network) uses a router to create\u00a0**secure encrypted tunnels**\u00a0that provide remote workers with\u00a0**secure access**\u00a0to an organization\u2019s network resources. This connection allows a remote user to access internal servers as if they were a host directly within the\u00a0**intranet**."
+  },
+  {
+    "id": 144,
+    "text": "Why would a Layer 2 switch need an IP address?",
+    "images": [],
+    "options": [
+      {
+        "text": "to enable the switch to send broadcast frames to attached PCs",
+        "is_correct": false
+      },
+      {
+        "text": "to enable the switch to function as a default gateway",
+        "is_correct": false
+      },
+      {
+        "text": "to enable the switch to be managed remotely",
+        "is_correct": true
+      },
+      {
+        "text": "to enable the switch to receive frames from attached PCs",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 10.3.2  \nA switch, as a Layer 2 device, does not need an IP address to transmit frames to attached devices. However, when a switch is accessed remotely through the network, it must have a Layer 3 address. The IP address must be applied to a virtual interface rather than to a physical interface. Routers, not switches, function as default gateways."
+  },
+  {
+    "id": 145,
+    "text": "Match each description to its corresponding term. (Not all options are used.)",
+    "images": [
+      "2024-11-19_102334.jpg"
+    ],
+    "options": [],
+    "explanation": "Topic 3.1.5"
+  },
+  {
+    "id": 146,
+    "text": "A user sends an HTTP request to a web server on a remote network. During encapsulation for this request, what information is added to the address field of a frame to indicate the destination?",
+    "images": [],
+    "options": [
+      {
+        "text": "the network domain of the destination host",
+        "is_correct": false
+      },
+      {
+        "text": "the IP address of the default gateway",
+        "is_correct": false
+      },
+      {
+        "text": "the MAC address of the destination host",
+        "is_correct": false
+      },
+      {
+        "text": "the MAC address of the default gateway",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 9.1.2  \nA frame is encapsulated with source and destination MAC addresses. The source device will not know the MAC address of the remote host. An ARP request will be sent by the source and will be responded to by the router. The router will respond with the MAC address of its interface, the one which is connected to the same network as the source."
+  },
+  {
+    "id": 147,
+    "text": "What is an advantage to using a protocol that is defined by an open standard?",
+    "images": [],
+    "options": [
+      {
+        "text": "A company can monopolize the market.",
+        "is_correct": false
+      },
+      {
+        "text": "The protocol can only be run on equipment from a specific vendor.",
+        "is_correct": false
+      },
+      {
+        "text": "An open standard protocol is not controlled or regulated by standards organizations.",
+        "is_correct": false
+      },
+      {
+        "text": "It encourages competition and promotes choices.",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 3.4.1  \nA monopoly by one company is not a good idea from a user point of view. If a protocol can only be run on one brand, it makes it difficult to have mixed equipment in a network. A proprietary protocol is not free to use. An open standard protocol will in general be implemented by a wide range of vendors."
+  },
+  {
+    "id": 148,
+    "text": "Data is being sent from a source PC to a destination server. Which three statements correctly describe the function of TCP or UDP in this situation? (Choose three.)",
+    "images": [],
+    "options": [
+      {
+        "text": "The source port field identifies the running application or service that will handle data returning to the PC.",
+        "is_correct": true
+      },
+      {
+        "text": "The TCP process running on the PC randomly selects the destination port when establishing a session with the server.",
+        "is_correct": false
+      },
+      {
+        "text": "UDP segments are encapsulated within IP packets for transport across the network.",
+        "is_correct": true
+      },
+      {
+        "text": "The UDP destination port number identifies the application or service on the server which will handle the data.",
+        "is_correct": true
+      },
+      {
+        "text": "TCP is the preferred protocol when a function requires lower network overhead.",
+        "is_correct": false
+      },
+      {
+        "text": "The TCP source port number identifies the sending host on the network.",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 14.4.2  \nLayer 4 port numbers identify the application or service which will handle the data. The source port number is added by the sending device and will be the destination port number when the requested information is returned. Layer 4 segments are encapsulated within IP packets. UDP, not TCP, is used when low overhead is needed. A source IP address, not a TCP source port number, identifies the sending host on the network. Destination port numbers are specific ports that a server application or service monitors for requests."
+  },
+  {
+    "id": 149,
+    "text": "Match each description with the corresponding TCP mechanism. (Not all options are used.)",
+    "images": [
+      "20.jpg"
+    ],
+    "options": [],
+    "explanation": "Topic 14.6"
+  },
+  {
+    "id": 150,
+    "text": "Refer to the exhibit. A company uses the address block of 128.107.0.0/16 for its network. What subnet mask would provide the maximum number of equal size subnets while providing enough host addresses for each subnet in the exhibit?",
+    "images": [
+      "i207609v1n1_207609.png"
+    ],
+    "options": [
+      {
+        "text": "255.255.255.192",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.0",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.128",
+        "is_correct": true
+      },
+      {
+        "text": "255.255.255.240",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.224",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 11.7.2  \nThe largest subnet in the topology has 100 hosts in it so the subnet mask must have at least 7 host bits in it (27-2=126). 255.255.255.0 has 8 hosts bits, but this does not meet the requirement of providing the maximum number of subnets."
+  },
+  {
+    "id": 151,
+    "text": "A network administrator wants to have the same subnet mask for three subnetworks at a small site. The site has the following networks and numbers of devices:",
+    "images": [],
+    "options": [
+      {
+        "text": "255.255.255.0",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.240",
+        "is_correct": true
+      },
+      {
+        "text": "255.255.255.248",
+        "is_correct": false
+      },
+      {
+        "text": "255.255.255.252",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 11.7.2  \nIf the same mask is to be used, then the network with the most hosts must be examined for number of hosts. Because this is 10 hosts, 4 host bits are needed. The /28 or 255.255.255.240 subnet mask would be appropriate to use for these networks. \u200b"
+  },
+  {
+    "id": 152,
+    "text": "Match each item to the type of topology diagram on which it is typically identified. (Not all options are used.)",
+    "images": [
+      "24.jpg"
+    ],
+    "options": [],
+    "explanation": "Topic 1.3.2  \nA logical topology diagram typically depicts the IP addressing scheme and groupings of devices and ports. A physical topology diagram shows how those devices are connected to each other and the network, focusing on the physical locations of intermediary devices, configured ports, and cabling."
+  },
+  {
+    "id": 153,
+    "text": "What two pieces of information are displayed in the output of the show ip interface brief command? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "IP addresses",
+        "is_correct": true
+      },
+      {
+        "text": "interface descriptions",
+        "is_correct": false
+      },
+      {
+        "text": "MAC addresses",
+        "is_correct": false
+      },
+      {
+        "text": "next-hop addresses",
+        "is_correct": false
+      },
+      {
+        "text": "Layer 1 statuses",
+        "is_correct": true
+      },
+      {
+        "text": "speed and duplex settings",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 10.2.3  \nThe command show ip interface brief shows the IP address of each interface, as well as the operational status of the interfaces at both Layer 1 and Layer 2. In order to see interface descriptions and speed and duplex settings, use the command show running-config interface. Next-hop addresses are displayed in the routing table with the command show ip route, and the MAC address of an interface can be seen with the command show interfaces."
+  },
+  {
+    "id": 154,
+    "text": "A user is complaining that an external web page is taking longer than normal to load.The web page does eventually load on the user machine. Which tool should the technician use with administrator privileges in order to locate where the issue is in the network?",
+    "images": [],
+    "options": [
+      {
+        "text": "ping",
+        "is_correct": false
+      },
+      {
+        "text": "nslookup",
+        "is_correct": false
+      },
+      {
+        "text": "tracert",
+        "is_correct": true
+      },
+      {
+        "text": "ipconfig /displaydns",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 17.4.3  \nThe Command Prompt command tracert will map the path from the PC to the web server and measure transit delays of packets across the network."
+  },
+  {
+    "id": 155,
+    "text": "Which value, that is contained in an IPv4 header field, is decremented by each router that receives a packet?",
+    "images": [],
+    "options": [
+      {
+        "text": "Header Length",
+        "is_correct": false
+      },
+      {
+        "text": "Differentiated Services",
+        "is_correct": false
+      },
+      {
+        "text": "Time-to-Live",
+        "is_correct": true
+      },
+      {
+        "text": "Fragment Offset",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 8.2.2  \nWhen a router receives a packet, the router will decrement the Time-to-Live (TTL) field by one. When the field reaches zero, the receiving router will discard the packet and will send an ICMP Time Exceeded message to the sender."
+  },
+  {
+    "id": 156,
+    "text": "A network technician is researching the use of fiber optic cabling in a new technology center. Which two issues should be considered before implementing fiber optic media? (Choose two.)",
+    "images": [],
+    "options": [
+      {
+        "text": "Fiber optic cabling requires different termination and splicing expertise from what copper cabling requires.",
+        "is_correct": true
+      },
+      {
+        "text": "Fiber optic cabling requires specific grounding to be immune to EMI.",
+        "is_correct": false
+      },
+      {
+        "text": "Fiber optic cabling is susceptible to loss of signal due to RFI.",
+        "is_correct": false
+      },
+      {
+        "text": "Fiber optic cable is able to withstand rough handling.",
+        "is_correct": false
+      },
+      {
+        "text": "Fiber optic provides higher data capacity but is more expensive than copper cabling.",
+        "is_correct": true
+      }
+    ],
+    "explanation": "Topic 4.5.6  \nFiber optic media is more expensive than copper cabling used over the same distance. Fiber optic cables use light instead of an electrical signal, so EMI and RFI are not issues. However, fiber optic does require different skills to terminate and splice."
+  },
+  {
+    "id": 157,
+    "text": "Match each description with an appropriate IP address. (Not all options are used.)",
+    "images": [
+      "2024-11-19_104050.jpg"
+    ],
+    "options": [],
+    "explanation": "Topic 11.3.4"
+  },
+  {
+    "id": 158,
+    "text": "A user is executing a tracert to a remote device. At what point would a router, which is in the path to the destination device, stop forwarding the packet?",
+    "images": [],
+    "options": [
+      {
+        "text": "when the router receives an ICMP Time Exceeded message",
+        "is_correct": false
+      },
+      {
+        "text": "when the RTT value reaches zero",
+        "is_correct": false
+      },
+      {
+        "text": "when the host responds with an ICMP Echo Reply message",
+        "is_correct": false
+      },
+      {
+        "text": "when the value in the TTL field reaches zero",
+        "is_correct": true
+      },
+      {
+        "text": "when the values of both the Echo Request and Echo Reply messages reach zero",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 13.1.4  \nWhen a router receives a traceroute packet, the value in the TTL field is decremented by 1. When the value in the field reaches zero, the receiving router will not forward the packet, and will send an ICMP Time Exceeded message back to the source."
+  },
+  {
+    "id": 159,
+    "text": "Users report that the network access is slow. After questioning the employees, the network administrator learned that one employee downloaded a third-party scanning program for the printer. What type of malware might be introduced that causes slow performance of the network?",
+    "images": [],
+    "options": [
+      {
+        "text": "virus",
+        "is_correct": false
+      },
+      {
+        "text": "worm",
+        "is_correct": true
+      },
+      {
+        "text": "phishing",
+        "is_correct": false
+      },
+      {
+        "text": "spam",
+        "is_correct": false
+      }
+    ],
+    "explanation": "Topic 16.2.1  \nA cybersecurity specialist needs to be familiar with the characteristics of the different types of malware and attacks that threaten an organization."
+  }
+]
